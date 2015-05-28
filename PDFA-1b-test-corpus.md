@@ -64,7 +64,7 @@
 
 [6-1-5-t02-pass-b](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t02-pass-b.pdf): File is a valid PDF/A-1b document: the document information dictionary contains a the /Title entry with value in hexadecimal format, which matches the value of dc:title property in the document XMP metadata
 
-[6-1-5-t02-pass-с](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t02-pass-с.pdf): File is a valid PDF/A-1b document: value of the /Title key in the document information dictionary is an indirect object with a string value equivalent to dc:title property in the document XMP metadata
+[6-1-5-t02-pass-с](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t02-pass-c.pdf): File is a valid PDF/A-1b document: value of the /Title key in the document information dictionary is an indirect object with a string value equivalent to dc:title property in the document XMP metadata
 
 [6-1-5-t02-pass-d](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t02-pass-d.pdf): File is a valid PDF/A-1b document: /Title entity in the document information dictionary is an indirect object with null as value; equivalent to the absence of this entity
 
@@ -73,9 +73,7 @@
 
 [6-1-6-t01-fail-a](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.6%20String%20objects/veraPDF%20test%20suite%206-1-6-t01-fail-a.pdf): A String object in hexadecimal format contains odd number of non-white-space characters
 
-[6-1-6-t01-fail-b](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.6%20String%20objects/veraPDF%20test%20suite%206-1-6-t01-fail-b.pdf): A String object in hexadecimal format contains non-white-space symbols outside the range 0 to 9, A to F or a to f
-
-[6-1-6-t01-fail-c](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.6%20String%20objects/veraPDF%20test%20suite%206-1-6-t01-fail-c.pdf): Document contains objects with hexadecimal strings, which contains even number of non-white-space characters. One symbol is not in ranges 0 to 9, A to F or a to f.
+[6-1-6-t01-fail-b](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.6%20String%20objects/veraPDF%20test%20suite%206-1-6-t01-fail-b.pdf): Document contains objects with hexadecimal strings, which contains even number of non-white-space characters. One symbol is not in ranges 0 to 9, A to F or a to f.
 
 [6-1-6-t01-pass-a](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.6%20String%20objects/veraPDF%20test%20suite%206-1-6-t01-pass-a.pdf): File is a valid PDF/A-1b document: All String objects in hexadecimal format have even number of non-white-space characters in the range 0 to 9, A to F or a to f
 
@@ -125,7 +123,7 @@
 
 [6-1-12-t03-pass-a](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.12%20Implementation%20limits/veraPDF%20test%20suite%206-1-12-t03-pass-a.pdf): File is a valid PDF/A-1b document: Bookmark contains more than 65535 bytes in hexadecimal representation, but has less than maximum allowed length (65535) after decoding from hexadecimal format
 
-[6-1-12-t03-pass-b](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.12%20Implementation%20limits/veraPDF%20test%20suite%206-1-12-t03-pass-b.pdf): File is a valid PDF/A-1b document: Bookmark contains more than 65535 bytes in hexadecimal representation, but has less than maximum allowed length (65535) after decoding from hexadecimal format
+[6-1-12-t03-pass-b](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.12%20Implementation%20limits/veraPDF%20test%20suite%206-1-12-t03-pass-b.pdf): File is a valid PDF/A-1b document: Bookmark contains more than 65535 bytes in octal representation, but has less than maximum allowed length (65535) after decoding from octal format
 
 [6-1-12- t03-pass-d] (https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.12%20Implementation%20limits/veraPDF%20test%20suite%206-1-12-t03-pass-d.pdf): Catalog contains a custom entry with 65540 bytes.
 
