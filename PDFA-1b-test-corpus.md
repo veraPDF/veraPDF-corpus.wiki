@@ -12,7 +12,7 @@
 
 [6-1-2-t02-fail-c](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.2%20File%20header/veraPDF%20test%20suite%206-1-2-t02-fail-c.pdf): File header not compliant with PDF/A: the comment following the file header contains ANSI characters in the first four bytes
 
-[6-1-2-t02-pass-a](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.2%20File%20header/veraPDF%20test%20suite%206-1-2-t02-pass-a.pdf):File is a valid PDF/A-1b document: the comment following the file header contains ANSI characters after the first four binary bytes
+[6-1-2-t02-pass-a](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.2%20File%20header/veraPDF%20test%20suite%206-1-2-t02-pass-a.pdf): File is a valid PDF/A-1b document: the comment following the file header contains ANSI characters after the first four binary bytes
 
 ### 6.1.3 - File trailer
 
@@ -40,29 +40,29 @@
 
 ### 6.1.5 - Document information dictionary
 
-[6-1-5-t01-fail-a](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-a.pdf): Document information dictionary is not consistent with the document XMP metadata: Title mismatch between Info dictionary and XMP metadata.
+[6-1-5-t01-fail-a](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-a.pdf): Document information dictionary is not consistent with the document XMP metadata: /Title mismatch between Info dictionary and XMP metadata.
 
-[6-1-5-t01-fail-b](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-b.pdf): Document information dictionary is not consistent with the document XMP metadata: Author mismatch between Info dictionary and XMP metadata.
+[6-1-5-t01-fail-b](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-b.pdf): Document information dictionary is not consistent with the document XMP metadata: /Author mismatch between Info dictionary and XMP metadata.
 
-[6-1-5-t01-fail-c](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-c.pdf): Document information dictionary is not consistent with the document XMP metadata: Subject mismatch between Info dictionary and XMP metadata.
+[6-1-5-t01-fail-c](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-c.pdf): Document information dictionary is not consistent with the document XMP metadata: /Subject mismatch between Info dictionary and XMP metadata.
 
-[6-1-5-t01-fail-d](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-d.pdf): Document information dictionary is not consistent with the document XMP metadata: Keywords mismatch between Info dictionary and XMP metadata.
+[6-1-5-t01-fail-d](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-d.pdf): Document information dictionary is not consistent with the document XMP metadata: /Keywords mismatch between Info dictionary and XMP metadata.
 
-[6-1-5-t01-fail-e](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-e.pdf): Document information dictionary is not consistent with the document XMP metadata: Creator mismatch between Info dictionary and XMP metadata.
+[6-1-5-t01-fail-e](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-e.pdf): Document information dictionary is not consistent with the document XMP metadata: /Creator mismatch between Info dictionary and XMP metadata.
 
-[6-1-5-t01-fail-f](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-f.pdf): Document information dictionary is not consistent with the document XMP metadata: Producer mismatch between Info dictionary and XMP metadata.
+[6-1-5-t01-fail-f](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-f.pdf): Document information dictionary is not consistent with the document XMP metadata: /Producer mismatch between Info dictionary and XMP metadata.
 
-[6-1-5-t01-fail-g](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-g.pdf): Document information dictionary is not consistent with the document XMP metadata: CreationDate mismatch between Info dictionary and XMP metadata.
+[6-1-5-t01-fail-g](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-g.pdf): Document information dictionary is not consistent with the document XMP metadata: /CreationDate mismatch between Info dictionary and XMP metadata.
 
-[6-1-5-t01-fail-h](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-h.pdf): Document information dictionary is not consistent with the document XMP metadata: ModDate mismatch between Info dictionary and XMP metadata.
+[6-1-5-t01-fail-h](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-h.pdf): Document information dictionary is not consistent with the document XMP metadata: /ModDate mismatch between Info dictionary and XMP metadata.
 
-[6-1-5-t01-fail-i](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-i.pdf): Document information dictionary is not consistent with the document XMP metadata: value of the Title entry in the document information dictionary is an indirect object with a string value different from dc:title in XMP metadata
+[6-1-5-t01-fail-i](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-i.pdf): Document information dictionary is not consistent with the document XMP metadata: value of the /Title entry in the document information dictionary is an indirect object with a string value different from dc:title in XMP metadata
 
-[6-1-5-t01-fail-j](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-j.pdf): Document information dictionary is not consistent with the document XMP metadata: value of Title entry in the document information dictionary is an indirect object with non-string value
+[6-1-5-t01-fail-j](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-j.pdf): Document information dictionary is not consistent with the document XMP metadata: value of /Title entry in the document information dictionary is an indirect object with non-string value
 
-[6-1-5-t02-pass-a](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t02-pass-a.pdf): File is a valid PDF/A-1b document: the document information dictionary contains a Description entry, which does not have analogs in predefined XMP schemas
+[6-1-5-t02-pass-a](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t02-pass-a.pdf): File is a valid PDF/A-1b document: the document information dictionary contains the /Description entry, which does not have analogs in predefined XMP schemas
 
-[6-1-5-t02-pass-b](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t02-pass-b.pdf): File is a valid PDF/A-1b document: the document information dictionary contains a the Title entry with value in hexadecimal format, which matches the value of dc:title property in the document XMP metadata
+[6-1-5-t02-pass-b](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t02-pass-b.pdf): File is a valid PDF/A-1b document: the document information dictionary contains a the /Title entry with value in hexadecimal format, which matches the value of dc:title property in the document XMP metadata
 
 [6-1-5-t02-pass-с](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t02-pass-с.pdf): File is a valid PDF/A-1b document: value of the /Title key in the document information dictionary is an indirect object with a string value equivalent to dc:title property in the document XMP metadata
 
@@ -71,13 +71,13 @@
 
 ### 6.1.6 - String objects
 
-[6-1-6-t01-fail-a](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.6%20String%20objects/veraPDF%20test%20suite%206-1-6-t01-fail-a.pdf): One string objects in hexadecimal format contain odd number of non-white-space characters
+[6-1-6-t01-fail-a](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.6%20String%20objects/veraPDF%20test%20suite%206-1-6-t01-fail-a.pdf): A String object in hexadecimal format contains odd number of non-white-space characters
 
-[6-1-6-t01-fail-b](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.6%20String%20objects/veraPDF%20test%20suite%206-1-6-t01-fail-b.pdf): Some String objects in hexadecimal format contain non-white-space symbols outside the range 0 to 9, A to F or a to f
+[6-1-6-t01-fail-b](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.6%20String%20objects/veraPDF%20test%20suite%206-1-6-t01-fail-b.pdf): A String object in hexadecimal format contains non-white-space symbols outside the range 0 to 9, A to F or a to f
 
 [6-1-6-t01-fail-c](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.6%20String%20objects/veraPDF%20test%20suite%206-1-6-t01-fail-c.pdf): Document contains objects with hexadecimal strings, which contains even number of non-white-space characters. One symbol is not in ranges 0 to 9, A to F or a to f.
 
-[6-1-6-t01-pass-a](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.6%20String%20objects/veraPDF%20test%20suite%206-1-6-t01-pass-a.pdf): File is a valid PDF/A-1b document: All String obejcts in hexadecimal format have even number of non-white-space characters in the range 0 to 9, A to F or a to f
+[6-1-6-t01-pass-a](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.6%20String%20objects/veraPDF%20test%20suite%206-1-6-t01-pass-a.pdf): File is a valid PDF/A-1b document: All String objects in hexadecimal format have even number of non-white-space characters in the range 0 to 9, A to F or a to f
 
 ### 6.1.10 - Filters
 
@@ -85,7 +85,7 @@
 
 [6-1-10-t01-fail-b](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.10%20Filters/veraPDF%20test%20suite%206-1-10-t01-fail-b.pdf): LZW compression used in ICC profile
 
-[6-1-10-t01-pass-a](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.10%20Filters/veraPDF%20test%20suite%206-1-10-t01-pass-a.pdf): File is a valid PDF/A-1b document: LZW compression used for private data. A stream reffered from Catalog dictionary by /XXData key
+[6-1-10-t01-pass-a](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.10%20Filters/veraPDF%20test%20suite%206-1-10-t01-pass-a.pdf): File is a valid PDF/A-1b document: LZW compression used for private data. A stream referred from the document Catalog by /XXData key
 
 
 ### 6.1.12 - Implementation limits
