@@ -6,3 +6,8 @@ This test suite complements Isartor and Bavaria test suites and follows their te
 - all test files are atomic
 - they are self-documented via the document outlines
 - the naming pattern and the directory structure indicate relevant parts of ISO 19005-1 specification
+
+***
+
+Copyright: [veraPDF Consoritium](http://www.verapdf.org)<br>
+Licensed under [Creative Commons Attribution 3.0 Unported (CC-BY 3.0)](http://creativecommons.org/licenses/by/3.0/)
