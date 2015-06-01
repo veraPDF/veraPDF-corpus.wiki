@@ -24,6 +24,8 @@
 
 [6-1-3-t02-pass-a](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.3%20File%20trailer/veraPDF%20test%20suite%206-1-3-t02-pass-a.pdf): File is a valid PDF/A-1b document: Linearized file: ID  is missing in the last trailer dictionary, but is present in the first page trailer
 
+**Note to 6-1-3-t02-pass-a:** ISO 19005-1:2005/Cor.2:2011: In a linearized PDF, if the ID keyword is present in both the first page trailer dictionary and the last trailer dictionary, the value to both instances of the ID keyword shall be identical.
+
 ### 6.1.4 - Cross reference table
 
 [6-1-4-t01-fail-a](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.4%20Cross%20reference%20table/veraPDF%20test%20suite%206-1-4-t01-fail-a.pdf): Cross reference subsection is incorrectly formatted: the first subsection has extra spaces between the starting object number and the range
@@ -45,6 +47,8 @@
 [6-1-5-t01-fail-b](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-b.pdf): Document information dictionary is not consistent with the document XMP metadata: /Author mismatch between Info dictionary and XMP metadata.
 
 [6-1-5-t01-fail-c](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-c.pdf): Document information dictionary is not consistent with the document XMP metadata: /Subject mismatch between Info dictionary and XMP metadata.
+
+**Note to 6-1-5-t01-fail-c:** ISO 19005-1:2005/Cor.1:2007: Subject => dc:description["x-default"]
 
 [6-1-5-t01-fail-d](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-d.pdf): Document information dictionary is not consistent with the document XMP metadata: /Keywords mismatch between Info dictionary and XMP metadata.
 
@@ -135,6 +139,10 @@
 
 [6-1-12- t08-fail-a](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.12%20Implementation%20limits/veraPDF%20test%20suite%206-1-12-t08-fail-a.pdf): Maximal number of nested graphic states (28) is exceeded. Nesting level of q/Q operators is 29 in page content stream.
 
+[6-1-12-t08-pass-a](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.12%20Implementation%20limits/veraPDF%20test%20suite%206-1-12-t08-pass-a.pdf): File is a valid PDF/A-1b document: Max.number of nested graphic states. Nesting level of q/Q operators is 28 in page content stream
+
 [6-1-12- t09-fail-a](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.12%20Implementation%20limits/veraPDF%20test%20suite%206-1-12-t09-fail-a.pdf): Maximum number of colorants (8) for DeviceN color space is exceeded. DeviceN colorspace contains 9 colorants.
 
 [6-1-12- t10-fail-a](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.12%20Implementation%20limits/veraPDF%20test%20suite%206-1-12-t10-fail-a.pdf): Maximum value of a CID (65535) is exceeded. An embedded CMap refers to character identifier with value 65536.
+
+[6-1-12-t10-pass-a](https://github.com/veraPDF/veraPDF-corpus-PDFA-1b/raw/master/PDF_A-1b/6.1%20File%20structure/6.1.12%20Implementation%20limits/veraPDF%20test%20suite%206-1-12-t10-pass-a.pdf): File is a valid PDF/A-1b document: Maximum value of a CID (65535) is exceeded, but CID is not referenced
