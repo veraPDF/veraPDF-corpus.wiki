@@ -2,7 +2,7 @@
 
 ## 6.1.10 Inline image dictionaries
 
-[veraPDF test suite 6-1-10-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.10%20Inline%20image%20dictionaries/veraPDF%20test%20suite%206-1-10-t01-fail-a.pdf): LZW compression used in Inline Image; the F entry has value "LZW" in the Inline Image dictionary
+[veraPDF test suite 6-1-10-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.10%20Inline%20image%20dictionaries/veraPDF%20test%20suite%206-1-10-t01-fail-a.pdf):LZW compression used in Inline Image; the F entry has value "LZW" in the Inline Image dictionary
 
 [veraPDF test suite 6-1-10-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.10%20Inline%20image%20dictionaries/veraPDF%20test%20suite%206-1-10-t01-fail-b.pdf): LZW compression used in Inline Image; the F entry has value "LZWDecode" in the Inline Image dictionary
 
