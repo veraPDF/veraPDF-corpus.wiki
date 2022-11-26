@@ -4,11 +4,13 @@
 
 ### 6.2.4.1 General
 
-[veraPDF test suite 6-2-4-1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4e/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.1%20General/veraPDF%20test%20suite%206-2-4-1-t01-fail-a.pdf): DeviceRGB colour space is used in 3D annotation; Document does't contain GTS_PDFA1 OutputIntent
+[veraPDF test suite 6-2-4-1-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4e/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.1%20General/veraPDF%20test%20suite%206-2-4-1-t01-pass-a.pdf): CalRGB colour space is used in 3D annotation; Document doesn't contain GTS_PDFA1 OutputIntent
 
-[veraPDF test suite 6-2-4-1-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4e/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.1%20General/veraPDF%20test%20suite%206-2-4-1-t01-pass-a.pdf): CalRGB colour space is used in 3D annotation; Document does't contain GTS_PDFA1 OutputIntent
+[veraPDF test suite 6-2-4-1-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4e/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.1%20General/veraPDF%20test%20suite%206-2-4-1-t01-pass-b.pdf): ICCBased RGB colour space is used in 3D annotation; Document doesn't contain GTS_PDFA1 OutputIntent
 
-[veraPDF test suite 6-2-4-1-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4e/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.1%20General/veraPDF%20test%20suite%206-2-4-1-t01-pass-b.pdf): ICCBased RGB colour space is used in 3D annotation; Document does't contain GTS_PDFA1 OutputIntent
+### 6.2.4.3 Uncalibrated - Device colour spaces
+
+[veraPDF test suite 6-2-4-3-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4e/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.3%20Uncalibrated%20-%20Device%20colour%20spaces/veraPDF%20test%20suite%206-2-4-3-t02-fail-a.pdf): DeviceRGB colour space is used in 3D annotation; Document does't contain GTS_PDFA1 OutputIntent
 
 # 6.3 Annotations
 
