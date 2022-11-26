@@ -4,7 +4,7 @@
 
 [5-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/5%20Version%20identification/5-t01-pass-a.pdf): PDF/UA Identifier is present.
 
-[5-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/5%20Version%20identification/5-t02-fail-a.pdf): \<pdfuaid:part\>2</pdfuaid:part> is present.
+[5-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/5%20Version%20identification/5-t02-fail-a.pdf): \<pdfuaid:part\>2\</pdfuaid:part\> is present.
 
 [5-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/5%20Version%20identification/5-t02-pass-a.pdf): <pdfuaid:part>1</pdfuaid:part> is present.
 
