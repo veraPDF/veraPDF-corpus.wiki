@@ -118,7 +118,8 @@ TWG: A conforming PDF/A may contain any custom data not specified by PDF Referen
 
 [veraPDF test suite 6-1-12-t02-pass-j.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.12%20Implementation%20limits/veraPDF%20test%20suite%206-1-12-t02-pass-j.pdf): Contains /Font [13 0 R 30000.1] in ExtGState dictionary
 
-[veraPDF test suite 6-1-12-t02-pass-k.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.12%20Implementation%20limits/veraPDF%20test%20suite%206-1-12-t02-pass-k.pdf)
+[veraPDF test suite 6-1-12-t02-pass-k.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.12%20Implementation%20limits/veraPDF%20test%20suite%206-1-12-t02-pass-k.pdf): Td operator contains 65568 digits in fractional part.
+
 [veraPDF test suite 6-1-12-t02-pass-l.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.12%20Implementation%20limits/veraPDF%20test%20suite%206-1-12-t02-pass-l.pdf): Contains /Font [13 0 R 60000] in ExtGState dictionary
 
 [veraPDF test suite 6-1-12-t03-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.12%20Implementation%20limits/veraPDF%20test%20suite%206-1-12-t03-fail-a.pdf): Maximum length of a string is more than 65535. The last bookmark contains 65827 bytes
@@ -203,10 +204,8 @@ ISO WG Resolution: The implementation limit for CID values is applied to a CMap 
 
 [veraPDF test suite 6-2-3-3-t01-fail-p.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.3.3%20Uncalibrated%20color%20space/veraPDF%20test%20suite%206-2-3-3-t01-fail-p.pdf): DeviceCMYK colour space is used inside the content stream of a colored tilling pattern; This pattern is used for path drawing on the page via S operator; PDF/A-1 OutputIntent uses a RGB-based output ICC profile
 
-[veraPDF test suite 6-2-3-3-t01-fail-q.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.3.3%20Uncalibrated%20color%20space/veraPDF%20test%20suite%206-2-3-3-t01-fail-q.pdf)
-[veraPDF test suite 6-2-3-3-t01-fail-r.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.3.3%20Uncalibrated%20color%20space/veraPDF%20test%20suite%206-2-3-3-t01-fail-r.pdf)
-[veraPDF test suite 6-2-3-3-t01-fail-s.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.3.3%20Uncalibrated%20color%20space/veraPDF%20test%20suite%206-2-3-3-t01-fail-s.pdf)
-[veraPDF test suite 6-2-3-3-t01-fail-t.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.3.3%20Uncalibrated%20color%20space/veraPDF%20test%20suite%206-2-3-3-t01-fail-t.pdf)
+[veraPDF test suite 6-2-3-3-t01-fail-t.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.3.3%20Uncalibrated%20color%20space/veraPDF%20test%20suite%206-2-3-3-t01-fail-t.pdf): DeviceCMYK colour space is used inside the content stream of a colored tilling pattern; This pattern is used for path drawing on the page via " operator; PDF/A-1 OutputIntent uses a RGB-based output ICC profile
+
 [veraPDF test suite 6-2-3-3-t01-fail-u.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.3.3%20Uncalibrated%20color%20space/veraPDF%20test%20suite%206-2-3-3-t01-fail-u.pdf): DeviceRGB colour space is used for text stroke with text rendering mode 0; PDF/A-1 OutputIntent has a monochrome output ICC profile
 
 [veraPDF test suite 6-2-3-3-t01-fail-v.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.3.3%20Uncalibrated%20color%20space/veraPDF%20test%20suite%206-2-3-3-t01-fail-v.pdf): DeviceRGB colour space is used for text fill with text rendering mode 1; PDF/A-1 OutputIntent has a monochrome output ICC profile
@@ -216,6 +215,12 @@ ISO WG Resolution: The implementation limit for CID values is applied to a CMap 
 [veraPDF test suite 6-2-3-3-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.3.3%20Uncalibrated%20color%20space/veraPDF%20test%20suite%206-2-3-3-t01-pass-b.pdf): DeviceCMYK colour space is used in image; PDF/A-1 OutputIntent uses a CMYK-based output ICC profile
 
 [veraPDF test suite 6-2-3-3-t01-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.3.3%20Uncalibrated%20color%20space/veraPDF%20test%20suite%206-2-3-3-t01-pass-c.pdf): DeviceRGB colour space is used for text; PDF/A-1 OutputIntent uses an RGB-based output ICC profile
+
+[veraPDF test suite 6-2-3-3-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.3.3%20Uncalibrated%20color%20space/veraPDF%20test%20suite%206-2-3-3-t02-fail-a.pdf): DeviceCMYK colour space is used inside the content stream of a colored tilling pattern; This pattern is used for path drawing on the page via ' operator; PDF/A-1 OutputIntent uses a RGB-based output ICC profile
+
+[veraPDF test suite 6-2-3-3-t02-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.3.3%20Uncalibrated%20color%20space/veraPDF%20test%20suite%206-2-3-3-t02-fail-b.pdf): DeviceCMYK colour space is used inside the content stream of a colored tilling pattern; This pattern is used for path drawing on the page via TJ operator; PDF/A-1 OutputIntent uses a RGB-based output ICC profile
+
+[veraPDF test suite 6-2-3-3-t02-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.3.3%20Uncalibrated%20color%20space/veraPDF%20test%20suite%206-2-3-3-t02-fail-c.pdf): DeviceCMYK colour space is used inside the content stream of a colored tilling pattern; This pattern is used for path drawing on the page via Tj operator; PDF/A-1 OutputIntent uses a RGB-based output ICC profile
 
 [veraPDF test suite 6-2-3-3-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.3.3%20Uncalibrated%20color%20space/veraPDF%20test%20suite%206-2-3-3-t02-pass-a.pdf): DeviceGray colour space is used for path drawing on the page; the PDF/A-1 OutputIntent uses a CMYK-based output ICC profile
 
