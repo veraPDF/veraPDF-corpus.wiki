@@ -190,14 +190,13 @@ Lang entry is not present in Document Catalog, structure element dictionary.
 Lang entry is present in Document Catalog.
 
 [7.2-t21-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t21-pass-b.pdf): Lang and ActualText entries are present in H1
-
+.
 
 [7.2-t21-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t21-pass-c.pdf): Lang entry is present in Document structure element,
-
-Document is a parent structure element
-
+ Document is a parent structure element
+.
 ActualText is present in Second Paragraph
-
+.
 
 [7.2-t22-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t22-fail-a.pdf): Alt entry is present in Figure.
 Lang entry is not present in Document Catalog, structure element dictionary.
@@ -206,12 +205,12 @@ Lang entry is not present in Document Catalog, structure element dictionary.
 Lang entry is present in Document Catalog.
 
 [7.2-t22-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t22-pass-b.pdf): Lang and Alt entries are present in Figure
-
+.
 
 [7.2-t22-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t22-pass-c.pdf): Lang entry is present in Document structure element, Document is a parent structure element
-
+.
 Alt is present in Figure
-
+.
 
 [7.2-t23-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t23-fail-a.pdf): E entry is present in P structure element.
 Lang entry is not present in Document Catalog, structure element dictionary.
@@ -220,28 +219,27 @@ Lang entry is not present in Document Catalog, structure element dictionary.
 Lang entry is present in Document Catalog.
 
 [7.2-t23-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t23-pass-b.pdf): Lang and E entries are present in Paragraph
-
+.
 
 [7.2-t23-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t23-pass-c.pdf): Lang entry is present in Document structure element, 
-
-Document is a parent structure element
-
+ Document is a parent structure element
+.
 E is present in Span
-
+.
 
 [7.2-t24-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t24-fail-a.pdf): Lang entry is not present in Document Catalog, structure element dictionary.
 
 [7.2-t24-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t24-pass-a.pdf): Lang entry is present in Document Catalog.
 
 [7.2-t24-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t24-pass-b.pdf): Lang and Contents entries are present in Link
-
+.
 
 [7.2-t25-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t25-fail-a.pdf): Lang is not present in Form or Document Catalog.
 
 [7.2-t25-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t25-pass-a.pdf): Lang is present in Document Catalog.
 
 [7.2-t25-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t25-pass-b.pdf): Lang and TU entries are present in Form
-
+.
 
 [7.2-t26-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t26-fail-a.pdf): TOCI is not contained in TOC.
 
@@ -340,68 +338,65 @@ Subtag of Lang is "PT".
 Lang is not present in marked content sequence.
 
 [7.2-t30-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t30-pass-a.pdf): Lang and ActualText entries are present in marked content sequence
-
+.
 
 [7.2-t30-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t30-pass-b.pdf): Lang entry is present in each Paragraph structure element
-
+.
 ActualText is present in marked content sequence
-
+.
 Second Paragraph is a parent structure element where ActualText is
-
-present
-
+ present
+.
 
 [7.2-t31-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t31-fail-a.pdf): Alt is present in marked content sequence.
 Lang is not present in marked content sequence.
 
 [7.2-t31-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t31-pass-a.pdf): Lang and Alt entries are present in marked content sequence 
-
+.
 
 [7.2-t31-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t31-pass-b.pdf): Lang entry is not present anywhere instead Paragraph structure elements
-
+.
 Alt is present in marked content sequence enclosing in Span
-
+.
 Paragraph is a parent of Span
-
+.
 
 [7.2-t32-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t32-fail-a.pdf): E is present in marked content sequence.
 Lang is not present in marked content sequence.
 
 [7.2-t32-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t32-pass-a.pdf): Lang and E entries are present in marked content sequence 
-
+.
 
 [7.2-t32-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t32-pass-b.pdf): Lang entry is not present anywhere instead Paragraph structure 
-
-elements
-
+ elements
+.
 E is present in marked content sequence enclosing in Span
-
+.
 Paragraph is a parent of Span
-
+.
 
 [7.2-t33-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t33-fail-a.pdf): Lang entry is not present in Document Catalog for determination "dc:title".
 
 [7.2-t33-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t33-pass-a.pdf): "dc:title" is determined through Lang entry in Document Catalog.
 
 [7.2-t33-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t33-pass-b.pdf): Lang entry is not present in Document Catalog
-
+.
 xml:lang="en-US" is present for dc:title in metadata
-
+.
 
 [7.2-t34-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t34-fail-a.pdf): Lang entry is not present in Document Catalog, structure element dictionary and property list.
 
 [7.2-t34-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t34-pass-a.pdf): Lang entry is present in Document Catalog.
 
 [7.2-t34-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t34-pass-b.pdf): Lang entry is present for each structure elements
-
+.
 
 [7.2-t34-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t34-pass-c.pdf): Lang entry is present in property list 
-
+.
 
 [7.2-t34-pass-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t34-pass-d.pdf): Lang entry is present in Document structure element, Document is a parent structure 
-
-element
-
+ element
+.
 
 [7.2-t36-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t36-fail-a.pdf): Span is contained in THead.
 
