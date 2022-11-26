@@ -45,14 +45,19 @@ Real content is tagged.
 p is not standard type; standard type is P(case sensitive).
 
 [7.1-t05-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t05-fail-b.pdf): RoleMap entry is present with next values: .
+Standard -> Text body
+Text body -> p(case sensitive)
 
 [7.1-t05-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t05-fail-c.pdf): Standard structure element is remapped to empty string.
+Standard -> ""
 
 [7.1-t05-fail-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t05-fail-d.pdf): Non-standard structure elements "Text body" and "Standard" are rolemapped to each other.
 
 [7.1-t05-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t05-pass-a.pdf): RoleMap entry is present with value : "Standard - \> P".
 
 [7.1-t05-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t05-pass-b.pdf): RoleMap entry is present with next values: .
+Standard -> Text body
+Text body -> P
 
 [7.1-t06-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t06-fail-a.pdf): Rolemap entry is present.
 LI rolemapped to LI.
@@ -442,6 +447,7 @@ Value of Headers for TH (Row) is empty.
 
 [7.5-t01-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.5%20Tables/7.5-t01-fail-c.pdf): Scope attribute is not present in TH cells.
 Table Heading (Row).
+Headers attribute is associated with ID that is not present
 
 [7.5-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.5%20Tables/7.5-t01-pass-a.pdf): ID and Header are not present in standard structure types of Table.
 Scope attribute is present for all TH cells.
@@ -806,6 +812,10 @@ WMode in CMap stream is 0.
 ## 7.21.7 Unicode character maps
 
 [7.21.7-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t01-fail-a.pdf): A font dictionary does not contain the ToUnicode entry and none of the following is true:.
+the font uses MacRomanEncoding, MacExpertEncoding or WinAnsiEncoding,
+the font is a Type 1 or Type 3 font and the glyph names of the glyphs referenced are all contained in the Adobe Glyph List or the set of named characters in the Symbol font, as defined in ISO 32000-1:2008, Annex D,
+the font is a Type 0 font, and its descendant CIDFont uses Adobe-GB1, Adobe-CNS1, Adobe-Japan1 or Adobe-Korea1 character collections
+the font is a non-symbolic TrueType font
 
 [7.21.7-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t01-pass-a.pdf): A Type0 font uses the Adobe-Japan1 character collection and does not contain the ToUnicode entry.
 
@@ -815,12 +825,12 @@ WMode in CMap stream is 0.
 
 [7.21.7-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t02-fail-a.pdf): Unicode value in ToUnicode CMap is \<0000\>.
 
-[7.21.7-t02-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t02-fail-b.pdf): Unicode value in ToUnicode CMap is \\<fffe\>.
+[7.21.7-t02-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t02-fail-b.pdf): Unicode value in ToUnicode CMap is \<fffe\>.
 
-[7.21.7-t02-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t02-fail-c.pdf): Unicode value in ToUnicode CMap is \\<feff\>.
+[7.21.7-t02-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t02-fail-c.pdf): Unicode value in ToUnicode CMap is \<feff\>.
 
 [7.21.7-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t02-pass-a.pdf): Unicode value in ToUnicode CMap is \<0075\>.
-Unicode values: \<0000\>, \\<fffe\>, \\<feff\> are not present.
+Unicode values: \<0000\>, \<fffe\>, \<feff\> are not present.
 
 ## 7.21.8 Use of .notdef glyph
 
