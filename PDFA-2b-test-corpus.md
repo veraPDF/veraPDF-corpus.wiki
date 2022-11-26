@@ -48,7 +48,8 @@
 
 [veraPDF test suite 6-1-6-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.6%20String%20objects/veraPDF%20test%20suite%206-1-6-t01-fail-a.pdf): A string object in hexadecimal format contains odd number of non-white-space characters
 
-[veraPDF test suite 6-1-6-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.6%20String%20objects/veraPDF%20test%20suite%206-1-6-t01-pass-a.pdf)
+[veraPDF test suite 6-1-6-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.6%20String%20objects/veraPDF%20test%20suite%206-1-6-t01-pass-a.pdf): The file is a valid PDF/A-2b document: All String obejcts in hexadecimal format have even number of non-white-space characters in the range 0 to 9, A to F or a to f
+
 [veraPDF test suite 6-1-6-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.6%20String%20objects/veraPDF%20test%20suite%206-1-6-t02-fail-a.pdf): Several string objects in hexadecimal format contain non-white-space symbols outside the range 0 to 9, A to F or a to f
 
 ## 6.1.7.1 General
@@ -635,7 +636,8 @@ TWG: A content stream that references other objects, such as images and fonts th
 
 ### 6.2.11.5 Font metrics
 
-[veraPDF test suite 6-2-11-5-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.5%20Font%20metrics/veraPDF%20test%20suite%206-2-11-5-t01-fail-a.pdf)
+[veraPDF test suite 6-2-11-5-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.5%20Font%20metrics/veraPDF%20test%20suite%206-2-11-5-t01-fail-a.pdf): Width information for glyphs used for rendering is incosistent in Type1 font
+
 [veraPDF test suite 6-2-11-5-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.5%20Font%20metrics/veraPDF%20test%20suite%206-2-11-5-t01-fail-b.pdf): Width information for glyphs used for rendering is incosistent in MMType1 font
 
 [veraPDF test suite 6-2-11-5-t01-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.5%20Font%20metrics/veraPDF%20test%20suite%206-2-11-5-t01-fail-c.pdf): Width information for glyphs used for rendering is incosistent in Type3 font
@@ -670,7 +672,8 @@ TWG: A content stream that references other objects, such as images and fonts th
 
 ### 6.2.11.8 Use of .notdef glyph
 
-[veraPDF test suite 6-2-11-8-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.8%20Use%20of%20.notdef%20glyph/veraPDF%20test%20suite%206-2-11-8-t01-fail-a.pdf)
+[veraPDF test suite 6-2-11-8-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.8%20Use%20of%20.notdef%20glyph/veraPDF%20test%20suite%206-2-11-8-t01-fail-a.pdf): The text showing operator contains a reference to the .notdef glyph in Type1 font
+
 [veraPDF test suite 6-2-11-8-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.8%20Use%20of%20.notdef%20glyph/veraPDF%20test%20suite%206-2-11-8-t01-fail-b.pdf): The text showing operator contains a reference to the .notdef glyph in TrueType font
 
 [veraPDF test suite 6-2-11-8-t01-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.8%20Use%20of%20.notdef%20glyph/veraPDF%20test%20suite%206-2-11-8-t01-fail-c.pdf): The text showing operator contains a reference to the .notdef glyph in CIDFontType0 font
