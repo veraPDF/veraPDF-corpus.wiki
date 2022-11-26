@@ -6,7 +6,7 @@
 
 [5-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/5%20Version%20identification/5-t02-fail-a.pdf): \<pdfuaid:part\>2\</pdfuaid:part\> is present.
 
-[5-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/5%20Version%20identification/5-t02-pass-a.pdf): <pdfuaid:part>1</pdfuaid:part> is present.
+[5-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/5%20Version%20identification/5-t02-pass-a.pdf): \<pdfuaid:part\>1\</pdfuaid:part\> is present.
 
 # 7.1 General
 
@@ -41,7 +41,7 @@ Real content is tagged.
 
 [7.1-t04-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t04-pass-a.pdf): Suspect entry is present with value of false in MarkInfo dictionary.
 
-[7.1-t05-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t05-fail-a.pdf): RoleMap entry is present with value : "Standard - > p".
+[7.1-t05-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t05-fail-a.pdf): RoleMap entry is present with value : "Standard - \> p".
 p is not standard type; standard type is P(case sensitive).
 
 [7.1-t05-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t05-fail-b.pdf): RoleMap entry is present with next values: .
@@ -50,7 +50,7 @@ p is not standard type; standard type is P(case sensitive).
 
 [7.1-t05-fail-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t05-fail-d.pdf): Non-standard structure elements "Text body" and "Standard" are rolemapped to each other.
 
-[7.1-t05-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t05-pass-a.pdf): RoleMap entry is present with value : "Standard - > P".
+[7.1-t05-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t05-pass-a.pdf): RoleMap entry is present with value : "Standard - \> P".
 
 [7.1-t05-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t05-pass-b.pdf): RoleMap entry is present with next values: .
 
@@ -189,14 +189,10 @@ Lang entry is not present in Document Catalog, structure element dictionary.
 [7.2-t21-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t21-pass-a.pdf): ActualText entry is present in H1 structure element.
 Lang entry is present in Document Catalog.
 
-[7.2-t21-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t21-pass-b.pdf): Lang and ActualText entries are present in H1
-.
+[7.2-t21-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t21-pass-b.pdf): Lang and ActualText entries are present in H1.
 
-[7.2-t21-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t21-pass-c.pdf): Lang entry is present in Document structure element,
- Document is a parent structure element
-.
-ActualText is present in Second Paragraph
-.
+[7.2-t21-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t21-pass-c.pdf): Lang entry is present in Document structure element, Document is a parent structure element.
+ActualText is present in Second Paragraph.
 
 [7.2-t22-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t22-fail-a.pdf): Alt entry is present in Figure.
 Lang entry is not present in Document Catalog, structure element dictionary.
@@ -204,13 +200,10 @@ Lang entry is not present in Document Catalog, structure element dictionary.
 [7.2-t22-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t22-pass-a.pdf): Alt entry is present in Figure.
 Lang entry is present in Document Catalog.
 
-[7.2-t22-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t22-pass-b.pdf): Lang and Alt entries are present in Figure
-.
+[7.2-t22-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t22-pass-b.pdf): Lang and Alt entries are present in Figure.
 
-[7.2-t22-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t22-pass-c.pdf): Lang entry is present in Document structure element, Document is a parent structure element
-.
-Alt is present in Figure
-.
+[7.2-t22-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t22-pass-c.pdf): Lang entry is present in Document structure element, Document is a parent structure element.
+Alt is present in Figure.
 
 [7.2-t23-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t23-fail-a.pdf): E entry is present in P structure element.
 Lang entry is not present in Document Catalog, structure element dictionary.
@@ -218,28 +211,22 @@ Lang entry is not present in Document Catalog, structure element dictionary.
 [7.2-t23-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t23-pass-a.pdf): E entry is present in Paragraph.
 Lang entry is present in Document Catalog.
 
-[7.2-t23-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t23-pass-b.pdf): Lang and E entries are present in Paragraph
-.
+[7.2-t23-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t23-pass-b.pdf): Lang and E entries are present in Paragraph.
 
-[7.2-t23-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t23-pass-c.pdf): Lang entry is present in Document structure element, 
- Document is a parent structure element
-.
-E is present in Span
-.
+[7.2-t23-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t23-pass-c.pdf): Lang entry is present in Document structure element,  Document is a parent structure element.
+E is present in Span.
 
 [7.2-t24-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t24-fail-a.pdf): Lang entry is not present in Document Catalog, structure element dictionary.
 
 [7.2-t24-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t24-pass-a.pdf): Lang entry is present in Document Catalog.
 
-[7.2-t24-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t24-pass-b.pdf): Lang and Contents entries are present in Link
-.
+[7.2-t24-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t24-pass-b.pdf): Lang and Contents entries are present in Link.
 
 [7.2-t25-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t25-fail-a.pdf): Lang is not present in Form or Document Catalog.
 
 [7.2-t25-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t25-pass-a.pdf): Lang is present in Document Catalog.
 
-[7.2-t25-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t25-pass-b.pdf): Lang and TU entries are present in Form
-.
+[7.2-t25-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t25-pass-b.pdf): Lang and TU entries are present in Form.
 
 [7.2-t26-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t26-fail-a.pdf): TOCI is not contained in TOC.
 
@@ -337,66 +324,46 @@ Subtag of Lang is "PT".
 [7.2-t30-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t30-fail-a.pdf): ActualText is present in marked content sequence.
 Lang is not present in marked content sequence.
 
-[7.2-t30-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t30-pass-a.pdf): Lang and ActualText entries are present in marked content sequence
-.
+[7.2-t30-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t30-pass-a.pdf): Lang and ActualText entries are present in marked content sequence.
 
-[7.2-t30-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t30-pass-b.pdf): Lang entry is present in each Paragraph structure element
-.
-ActualText is present in marked content sequence
-.
-Second Paragraph is a parent structure element where ActualText is
- present
-.
+[7.2-t30-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t30-pass-b.pdf): Lang entry is present in each Paragraph structure element.
+ActualText is present in marked content sequence.
+Second Paragraph is a parent structure element where ActualText is present.
 
 [7.2-t31-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t31-fail-a.pdf): Alt is present in marked content sequence.
 Lang is not present in marked content sequence.
 
-[7.2-t31-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t31-pass-a.pdf): Lang and Alt entries are present in marked content sequence 
-.
+[7.2-t31-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t31-pass-a.pdf): Lang and Alt entries are present in marked content sequence .
 
-[7.2-t31-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t31-pass-b.pdf): Lang entry is not present anywhere instead Paragraph structure elements
-.
-Alt is present in marked content sequence enclosing in Span
-.
-Paragraph is a parent of Span
-.
+[7.2-t31-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t31-pass-b.pdf): Lang entry is not present anywhere instead Paragraph structure elements.
+Alt is present in marked content sequence enclosing in Span.
+Paragraph is a parent of Span.
 
 [7.2-t32-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t32-fail-a.pdf): E is present in marked content sequence.
 Lang is not present in marked content sequence.
 
-[7.2-t32-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t32-pass-a.pdf): Lang and E entries are present in marked content sequence 
-.
+[7.2-t32-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t32-pass-a.pdf): Lang and E entries are present in marked content sequence .
 
-[7.2-t32-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t32-pass-b.pdf): Lang entry is not present anywhere instead Paragraph structure 
- elements
-.
-E is present in marked content sequence enclosing in Span
-.
-Paragraph is a parent of Span
-.
+[7.2-t32-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t32-pass-b.pdf): Lang entry is not present anywhere instead Paragraph structure  elements.
+E is present in marked content sequence enclosing in Span.
+Paragraph is a parent of Span.
 
 [7.2-t33-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t33-fail-a.pdf): Lang entry is not present in Document Catalog for determination "dc:title".
 
 [7.2-t33-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t33-pass-a.pdf): "dc:title" is determined through Lang entry in Document Catalog.
 
-[7.2-t33-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t33-pass-b.pdf): Lang entry is not present in Document Catalog
-.
-xml:lang="en-US" is present for dc:title in metadata
-.
+[7.2-t33-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t33-pass-b.pdf): Lang entry is not present in Document Catalog.
+xml:lang="en-US" is present for dc:title in metadata.
 
 [7.2-t34-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t34-fail-a.pdf): Lang entry is not present in Document Catalog, structure element dictionary and property list.
 
 [7.2-t34-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t34-pass-a.pdf): Lang entry is present in Document Catalog.
 
-[7.2-t34-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t34-pass-b.pdf): Lang entry is present for each structure elements
-.
+[7.2-t34-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t34-pass-b.pdf): Lang entry is present for each structure elements.
 
-[7.2-t34-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t34-pass-c.pdf): Lang entry is present in property list 
-.
+[7.2-t34-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t34-pass-c.pdf): Lang entry is present in property list .
 
-[7.2-t34-pass-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t34-pass-d.pdf): Lang entry is present in Document structure element, Document is a parent structure 
- element
-.
+[7.2-t34-pass-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t34-pass-d.pdf): Lang entry is present in Document structure element, Document is a parent structure  element.
 
 [7.2-t36-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t36-fail-a.pdf): Span is contained in THead.
 
@@ -535,8 +502,8 @@ Value of ID is empty.
 # 7.15 XFA
 
 [7.15-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.15%20XFA/7.15-t01-fail-a.pdf): File contains the dynamicRender element with value “required”.
-><dynamicRender
->required</dynamicRender is present.
+\>\<dynamicRender
+\>required\</dynamicRender is present.
 
 # 7.16 Security
 
@@ -846,14 +813,14 @@ WMode in CMap stream is 0.
 
 [7.21.7-t01-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t01-pass-c.pdf): non-symbolic TrueType font is present so ToUnicode entry is not required.
 
-[7.21.7-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t02-fail-a.pdf): Unicode value in ToUnicode CMap is <0000>.
+[7.21.7-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t02-fail-a.pdf): Unicode value in ToUnicode CMap is \<0000\>.
 
-[7.21.7-t02-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t02-fail-b.pdf): Unicode value in ToUnicode CMap is \<fffe>.
+[7.21.7-t02-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t02-fail-b.pdf): Unicode value in ToUnicode CMap is \\<fffe\>.
 
-[7.21.7-t02-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t02-fail-c.pdf): Unicode value in ToUnicode CMap is \<feff>.
+[7.21.7-t02-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t02-fail-c.pdf): Unicode value in ToUnicode CMap is \\<feff\>.
 
-[7.21.7-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t02-pass-a.pdf): Unicode value in ToUnicode CMap is <0075>.
-Unicode values: <0000>, \<fffe>, \<feff> are not present.
+[7.21.7-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t02-pass-a.pdf): Unicode value in ToUnicode CMap is \<0075\>.
+Unicode values: \<0000\>, \\<fffe\>, \\<feff\> are not present.
 
 ## 7.21.8 Use of .notdef glyph
 
