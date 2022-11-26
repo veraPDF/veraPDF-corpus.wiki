@@ -58,7 +58,7 @@
 
 ### 6.8.3.4 Structure types
 
-[veraPDF test suite 6-8-3-4-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1a/6.8%20Logical%20structure/6.8.3%20Artifacts/6.8.3.4%20Structure%20types/veraPDF%20test%20suite%206-8-3-4-t01-fail-a.pdf): A Structure element uses a non-standart type and the StructTreeRoot does not contain the RoleMap
+[veraPDF test suite 6-8-3-4-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1a/6.8%20Logical%20structure/6.8.3%20Artifacts/6.8.3.4%20Structure%20types/veraPDF%20test%20suite%206-8-3-4-t01-fail-a.pdf): A Structure element uses a non-standard type and the StructTreeRoot does not contain the RoleMap
 
 [veraPDF test suite 6-8-3-4-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1a/6.8%20Logical%20structure/6.8.3%20Artifacts/6.8.3.4%20Structure%20types/veraPDF%20test%20suite%206-8-3-4-t01-pass-a.pdf): All non-standard structure types are mapped to standard ones via RoleMap in the StructTreeRoot dictionary
 
