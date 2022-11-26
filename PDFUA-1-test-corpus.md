@@ -853,7 +853,7 @@ WMode in CMap stream is 0.
 [7.21.7-t02-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t02-fail-c.pdf): Unicode value in ToUnicode CMap is <feff>.
 
 [7.21.7-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t02-pass-a.pdf): Unicode value in ToUnicode CMap is <0075>.
-Unicode values: <0000>, <fffe>, <feff> are not present.
+Unicode values: <0000>, '<fffe>', <feff> are not present.
 
 ## 7.21.8 Use of .notdef glyph
 
