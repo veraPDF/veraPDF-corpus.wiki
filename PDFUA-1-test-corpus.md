@@ -30,12 +30,12 @@ junk has not MCID.
 
 [7.1-t03-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t03-fail-a.pdf): Image is not marked as Artifact or real content.
 
-[7.1-t03-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t03-fail-b.pdf): Content shall be marked as Artifact or tagged as real content.
+[7.1-t03-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t03-fail-b.pdf): Content stream doesn't contain an "Artifact" tag.
 
 [7.1-t03-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t03-pass-a.pdf): Content is marked as Artifact.
 Real content is tagged.
 
-[7.1-t03-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t03-pass-b.pdf): Content shall be marked as Artifact or tagged as real content.
+[7.1-t03-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t03-pass-b.pdf): Content stream explicitly distinguished with the "Artifact" tag.
 
 [7.1-t04-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t04-fail-a.pdf): Suspect entry is present with value of true in MarkInfo dictionary.
 
@@ -508,8 +508,7 @@ Value of ID is empty.
 # 7.15 XFA
 
 [7.15-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.15%20XFA/7.15-t01-fail-a.pdf): File contains the dynamicRender element with value “required”.
-\>\<dynamicRender
-\>required\</dynamicRender is present.
+\<dynamicRender \>required\</dynamicRender\> is present.
 
 # 7.16 Security
 
@@ -624,6 +623,8 @@ Alt key is not present.
 Rectangle of CropBox is outside.
 
 [7.18.1-t03-pass-e.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.1%20General/7.18.1-t03-pass-e.pdf): TU key is present in Fields entry.
+
+[7.18.1-t03-pass-f.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.1%20General/7.18.1-t03-pass-f.pdf): For Widget annotations there is a value of the TU entry.
 
 ## 7.18.2 Annotation types
 
