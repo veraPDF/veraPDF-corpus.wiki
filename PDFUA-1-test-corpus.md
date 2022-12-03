@@ -82,6 +82,8 @@ LI rolemapped to LI.
 
 [7.1-t10-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t10-pass-a.pdf): "DisplayDocTitle: True" is present in ViewerPreferences dictionary.
 
+[7.1-t11-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t11-fail-a.pdf): StructTreeRoot entry of the document catalog dictionary is not present.
+
 # 7.2 Text
 
 [7.2-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t02-fail-a.pdf): Lang entry is not present in Document Catalog for determine language of "Outlines".
