@@ -40,13 +40,13 @@
 
 [veraPDF test suite 6-2-11-7-2-t01-pass-l.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2u/6.2%20Graphics/6.2.11%20Fonts/6.2.11.7%20Unicode%20character%20maps/6.2.11.7.2%20Level%20A%20and%20Level%20U%20conformance/veraPDF%20test%20suite%206-2-11-7-2-t01-pass-l.pdf): Symbolic TrueType font is used, the font dictionary includes a ToUnicode entry
 
-[veraPDF test suite 6-2-11-7-2-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2u/6.2%20Graphics/6.2.11%20Fonts/6.2.11.7%20Unicode%20character%20maps/6.2.11.7.2%20Level%20A%20and%20Level%20U%20conformance/veraPDF%20test%20suite%206-2-11-7-2-t02-fail-a.pdf): ToUnicode CMap is present; the Unicode value is <0000>
+[veraPDF test suite 6-2-11-7-2-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2u/6.2%20Graphics/6.2.11%20Fonts/6.2.11.7%20Unicode%20character%20maps/6.2.11.7.2%20Level%20A%20and%20Level%20U%20conformance/veraPDF%20test%20suite%206-2-11-7-2-t02-fail-a.pdf): ToUnicode CMap is present; the Unicode value is \<0000\>
 
-[veraPDF test suite 6-2-11-7-2-t02-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2u/6.2%20Graphics/6.2.11%20Fonts/6.2.11.7%20Unicode%20character%20maps/6.2.11.7.2%20Level%20A%20and%20Level%20U%20conformance/veraPDF%20test%20suite%206-2-11-7-2-t02-fail-b.pdf): ToUnicode CMap is present; the Unicode value is <fffe>
+[veraPDF test suite 6-2-11-7-2-t02-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2u/6.2%20Graphics/6.2.11%20Fonts/6.2.11.7%20Unicode%20character%20maps/6.2.11.7.2%20Level%20A%20and%20Level%20U%20conformance/veraPDF%20test%20suite%206-2-11-7-2-t02-fail-b.pdf): ToUnicode CMap is present; the Unicode value is \<fffe\>
 
-[veraPDF test suite 6-2-11-7-2-t02-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2u/6.2%20Graphics/6.2.11%20Fonts/6.2.11.7%20Unicode%20character%20maps/6.2.11.7.2%20Level%20A%20and%20Level%20U%20conformance/veraPDF%20test%20suite%206-2-11-7-2-t02-fail-c.pdf): ToUnicode CMap is present; the Unicode value is <feff>
+[veraPDF test suite 6-2-11-7-2-t02-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2u/6.2%20Graphics/6.2.11%20Fonts/6.2.11.7%20Unicode%20character%20maps/6.2.11.7.2%20Level%20A%20and%20Level%20U%20conformance/veraPDF%20test%20suite%206-2-11-7-2-t02-fail-c.pdf): ToUnicode CMap is present; the Unicode value is \<feff\>
 
-[veraPDF test suite 6-2-11-7-2-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2u/6.2%20Graphics/6.2.11%20Fonts/6.2.11.7%20Unicode%20character%20maps/6.2.11.7.2%20Level%20A%20and%20Level%20U%20conformance/veraPDF%20test%20suite%206-2-11-7-2-t02-pass-a.pdf): Unicode values <0000>, <fffe>, <feff> are not present in ToUnicode CMap
+[veraPDF test suite 6-2-11-7-2-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2u/6.2%20Graphics/6.2.11%20Fonts/6.2.11.7%20Unicode%20character%20maps/6.2.11.7.2%20Level%20A%20and%20Level%20U%20conformance/veraPDF%20test%20suite%206-2-11-7-2-t02-pass-a.pdf): Unicode values \<0000\>, \<fffe\>, \<feff\> are not present in ToUnicode CMap
 
 # 6.6 Metadata
 

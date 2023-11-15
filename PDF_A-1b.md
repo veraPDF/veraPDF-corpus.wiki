@@ -48,7 +48,7 @@ ISO 19005-1:2005/Cor.2:2011: In a linearized PDF, if the ID keyword is present i
 [veraPDF test suite 6-1-5-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-b.pdf): Document information dictionary is not consistent with the document XMP metadata: Author mismatch between Info dictionary and XMP metadata. 
 
 [veraPDF test suite 6-1-5-t01-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-c.pdf): Document information dictionary is not consistent with the document XMP metadata: Subject mismatch between Info dictionary and XMP metadata. 
-ISO 19005-1:2005/Cor.1:2007: Subject => dc:description["x-default"]
+ISO 19005-1:2005/Cor.1:2007: Subject =\> dc:description["x-default"]
 
 [veraPDF test suite 6-1-5-t01-fail-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-d.pdf): Document information dictionary is not consistent with the document XMP metadata: Keywords mismatch between Info dictionary and XMP metadata. 
 
@@ -1107,7 +1107,39 @@ ISO 19005-1:2005/Cor.2:2011 - If an annotation dictionary's Subtype key has a va
 
 ## 6.7.3 Document information dictionary
 
-[veraPDF test suite 6-7-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.3%20Document%20information%20dictionary/veraPDF%20test%20suite%206-7-3-t01-fail-a.pdf): Author mismatch between Info dictionary and XMP metadata. dc:creator contains more than one entry
+[veraPDF test suite 6-7-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.3%20Document%20information%20dictionary/veraPDF%20test%20suite%206-7-3-t01-fail-a.pdf): The value of CreationDate entry from the document information dictionary and XMP property xmp:CreateDate are not equivalent
+
+[veraPDF test suite 6-7-3-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.3%20Document%20information%20dictionary/veraPDF%20test%20suite%206-7-3-t01-pass-a.pdf): The value of CreationDate entry from the document information dictionary and XMP property xmp:CreateDate are equivalent
+
+[veraPDF test suite 6-7-3-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.3%20Document%20information%20dictionary/veraPDF%20test%20suite%206-7-3-t02-fail-a.pdf): The value of Title entry from the document information dictionary and XMP property dc:title are not equivalent
+
+[veraPDF test suite 6-7-3-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.3%20Document%20information%20dictionary/veraPDF%20test%20suite%206-7-3-t02-pass-a.pdf): The value of Title entry from the document information dictionary and XMP property dc:title are equivalent
+
+[veraPDF test suite 6-7-3-t03-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.3%20Document%20information%20dictionary/veraPDF%20test%20suite%206-7-3-t03-fail-a.pdf): Author mismatch between Info dictionary and XMP metadata. dc:creator contains more than one entry
+
+[veraPDF test suite 6-7-3-t03-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.3%20Document%20information%20dictionary/veraPDF%20test%20suite%206-7-3-t03-fail-b.pdf): The value of Author entry from the document information dictionary and XMP property dc:creator are not equivalent
+
+[veraPDF test suite 6-7-3-t03-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.3%20Document%20information%20dictionary/veraPDF%20test%20suite%206-7-3-t03-pass-a.pdf): The value of Author entry from the document information dictionary and XMP property dc:creator are equivalent
+
+[veraPDF test suite 6-7-3-t04-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.3%20Document%20information%20dictionary/veraPDF%20test%20suite%206-7-3-t04-fail-a.pdf): The value of Subject entry from the document information dictionary and XMP property dc:description are not equivalent
+
+[veraPDF test suite 6-7-3-t04-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.3%20Document%20information%20dictionary/veraPDF%20test%20suite%206-7-3-t04-pass-a.pdf): The value of Subject entry from the document information dictionary and XMP property dc:description are equivalent
+
+[veraPDF test suite 6-7-3-t05-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.3%20Document%20information%20dictionary/veraPDF%20test%20suite%206-7-3-t05-fail-a.pdf): The value of Keywords entry from the document information dictionary and XMP property pdf:Keywords are not equivalent
+
+[veraPDF test suite 6-7-3-t05-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.3%20Document%20information%20dictionary/veraPDF%20test%20suite%206-7-3-t05-pass-a.pdf): The value of Keywords entry from the document information dictionary and XMP property pdf:Keywords are equivalent
+
+[veraPDF test suite 6-7-3-t06-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.3%20Document%20information%20dictionary/veraPDF%20test%20suite%206-7-3-t06-fail-a.pdf): The value of Creator entry from the document information dictionary and XMP property xmp:CreatorTool are not equivalent
+
+[veraPDF test suite 6-7-3-t06-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.3%20Document%20information%20dictionary/veraPDF%20test%20suite%206-7-3-t06-pass-a.pdf): The value of Creator entry from the document information dictionary and XMP property xmp:CreatorTool are equivalent
+
+[veraPDF test suite 6-7-3-t07-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.3%20Document%20information%20dictionary/veraPDF%20test%20suite%206-7-3-t07-fail-a.pdf): The value of Producer entry from the document Info dictionary and XMP property pdf:Producer are not equivalent
+
+[veraPDF test suite 6-7-3-t07-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.3%20Document%20information%20dictionary/veraPDF%20test%20suite%206-7-3-t07-pass-a.pdf): The value of Producer entry from the document Info dictionary and XMP property pdf:Producer are equivalent
+
+[veraPDF test suite 6-7-3-t08-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.3%20Document%20information%20dictionary/veraPDF%20test%20suite%206-7-3-t08-fail-a.pdf): The value of ModDate entry from the document Info dictionary and XMP property xmp:ModifyDate are not equivalent
+
+[veraPDF test suite 6-7-3-t08-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.3%20Document%20information%20dictionary/veraPDF%20test%20suite%206-7-3-t08-pass-a.pdf): The value of ModDate entry from the document Info dictionary and XMP property xmp:ModifyDate are equivalent
 
 ## 6.7.8 Extension schemas
 

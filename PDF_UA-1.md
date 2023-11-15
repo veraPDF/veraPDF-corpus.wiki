@@ -8,6 +8,18 @@
 
 [5-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/5%20Version%20identification/5-t02-pass-a.pdf): \<pdfuaid:part\>1\</pdfuaid:part\> is present.
 
+[5-t03-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/5%20Version%20identification/5-t03-fail-a.pdf): Property 'part' of the PDF/UA Identification Schema has namespace 'pdfuaia' prefix.
+
+[5-t03-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/5%20Version%20identification/5-t03-pass-a.pdf): Property 'part' of the PDF/UA Identification Schema has namespace 'pdfuaid' prefix.
+
+[5-t04-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/5%20Version%20identification/5-t04-fail-a.pdf): Property 'amd' of the PDF/UA Identification Schema has namespace 'pdfuaia' prefix.
+
+[5-t04-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/5%20Version%20identification/5-t04-pass-a.pdf): Property 'amd' of the PDF/UA Identification Schema has namespace 'pdfuaid' prefix.
+
+[5-t05-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/5%20Version%20identification/5-t05-fail-a.pdf): Property 'corr' of the PDF/UA Identification Schema has namespace 'pdfuaia' prefix.
+
+[5-t05-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/5%20Version%20identification/5-t05-pass-a.pdf): Property 'corr' of the PDF/UA Identification Schema has namespace 'pdfuaid' prefix.
+
 # 7.1 General
 
 [7.1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t01-fail-a.pdf): All real content is tagged.
@@ -20,10 +32,10 @@ Artifact is not tagged in the structure tree.
 P has not MCID.
 
 [7.1-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t02-fail-a.pdf): Note is real content.
-Note is present in Artifact .
+Note is present in Artifact.
 
 [7.1-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t02-pass-a.pdf): Note is real content.
-Note is not present in Artifact .
+Note is not present in Artifact.
 
 [7.1-t02-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t02-pass-b.pdf): junk is present in Artifact.
 junk has not MCID.
@@ -44,20 +56,20 @@ Real content is tagged.
 [7.1-t05-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t05-fail-a.pdf): RoleMap entry is present with value : "Standard - \> p".
 p is not standard type; standard type is P(case sensitive).
 
-[7.1-t05-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t05-fail-b.pdf): RoleMap entry is present with next values: .
-Standard -> Text body
-Text body -> p(case sensitive)
+[7.1-t05-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t05-fail-b.pdf): RoleMap entry is present with next values:
+• Standard -> Text body
+• Text body -> p(case sensitive)
 
 [7.1-t05-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t05-fail-c.pdf): Standard structure element is remapped to empty string.
-Standard -> ""
+• Standard -> ""
 
 [7.1-t05-fail-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t05-fail-d.pdf): Non-standard structure elements "Text body" and "Standard" are rolemapped to each other.
 
 [7.1-t05-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t05-pass-a.pdf): RoleMap entry is present with value : "Standard - \> P".
 
-[7.1-t05-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t05-pass-b.pdf): RoleMap entry is present with next values: .
-Standard -> Text body
-Text body -> P
+[7.1-t05-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t05-pass-b.pdf): RoleMap entry is present with next values:
+• Standard -> Text body
+• Text body -> P
 
 [7.1-t06-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t06-fail-a.pdf): Rolemap entry is present.
 LI rolemapped to LI.
@@ -135,17 +147,6 @@ Each TR shall be enclosed in Table.
 [7.2-t13-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t13-fail-a.pdf): TFoot is present without TBody.
 
 [7.2-t14-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t14-fail-a.pdf): THead is present without TBody.
-
-[7.2-t15-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t15-fail-a.pdf): Attribute RowSpan with value 2 is present in empty cell.
-Attribute ColSpan with value 2 is present in TH1.
-
-[7.2-t15-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t15-fail-b.pdf): Attribute RowSpan with value 1 is present in empty cell.
-Attribute ColSpan with value 3 is present in TH1.
-
-[7.2-t15-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t15-fail-c.pdf): THead contains all Table Header Cells.
-TBody contains all Table Data Cells.
-
-[7.2-t15-fail-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t15-fail-d.pdf): All Table Header Cells are present in TR.
 
 [7.2-t15-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t15-pass-a.pdf): Attribute RowSpan with value 2 is present in empty cell.
 Attribute ColSpan with value 3 is present in TH1.
@@ -378,6 +379,19 @@ xml:lang="en-US" is present for dc:title in metadata.
 
 [7.2-t38-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t38-fail-a.pdf): Span is contained in TFoot.
 
+[7.2-t41-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t41-fail-a.pdf): Attribute RowSpan with value 5 is present in Header 1.
+
+[7.2-t42-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t42-fail-a.pdf): Attribute RowSpan with value 2 is present in empty cell.
+Attribute ColSpan with value 2 is present in TH1.
+
+[7.2-t43-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t43-fail-a.pdf): Attribute RowSpan with value 1 is present in empty cell.
+Attribute ColSpan with value 3 is present in TH1.
+
+[7.2-t43-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t43-fail-b.pdf): THead contains all Table Header Cells.
+TBody contains all Table Data Cells.
+
+[7.2-t43-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t43-fail-c.pdf): All Table Header Cells are present in TR.
+
 # 7.3 Graphics
 
 [7.3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.3%20Graphics/7.3-t01-fail-a.pdf): ActualText or Alt entries are not present in Figure structure element.
@@ -440,16 +454,10 @@ H and H1 are present in Sect.
 
 # 7.5 Tables
 
-[7.5-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.5%20Tables/7.5-t01-fail-a.pdf): Scope, Associated Headers and ID are not present in standard structure types of Table.
+[7.5-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.5%20Tables/7.5-t01-fail-a.pdf): ID and Headers are not present for cell (row = 2, column = 2).
+Scope attribute is not defined for the TH cells "15-003" and "Failure Condition".
 
-[7.5-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.5%20Tables/7.5-t01-fail-b.pdf): Scope attribute is not present in TH cells.
-ID and Header are present for all corresponding structure elements of Table.
-Value of ID for Index is empty.
-Value of Headers for TH (Row) is empty.
-
-[7.5-t01-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.5%20Tables/7.5-t01-fail-c.pdf): Scope attribute is not present in TH cells.
-Table Heading (Row).
-Headers attribute is associated with ID that is not present
+[7.5-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.5%20Tables/7.5-t01-fail-b.pdf): Scope, Associated Headers and ID are not present in standard structure types of Table.
 
 [7.5-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.5%20Tables/7.5-t01-pass-a.pdf): ID and Header are not present in standard structure types of Table.
 Scope attribute is present for all TH cells.
@@ -459,6 +467,19 @@ ID and Header are present for all corresponding structure elements of Table.
 
 [7.5-t01-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.5%20Tables/7.5-t01-pass-c.pdf): Scope attribute is not present in TH cells.
 (Index) Table Heading has no associated subcells.
+
+[7.5-t01-pass-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.5%20Tables/7.5-t01-pass-d.pdf): Scope attribute is not present in TH cells.
+ID and Header are present for all corresponding structure elements of Table.
+Value of ID for Index is empty.
+Value of Headers for TH (Row) is empty.
+
+[7.5-t01-pass-e.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.5%20Tables/7.5-t01-pass-e.pdf): Scope attribute is not present in TH cells.
+Table Heading (Row).
+• Headers attribute is associated with ID that is not present
+
+[7.5-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.5%20Tables/7.5-t02-fail-a.pdf): ID is not present for cell (row = 2, column = 2).
+Scope attribute is not defined for the TH cells "15-003" and "Failure Condition".
+TD "a cell" references to an undefined Header "12345".
 
 # 7.7 Mathematical expressions
 
@@ -530,7 +551,6 @@ Password is "password".
 [7.18.1-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.1%20General/7.18.1-t01-pass-b.pdf): Widget annotation is present in Form structure element instead Annot.
 
 [7.18.1-t01-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.1%20General/7.18.1-t01-pass-c.pdf): Annotation of the subtype "FREETEXT" (in upper case) is not standard.
-.
 FREETEXT annot is present in Annot tag.
 
 [7.18.1-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.1%20General/7.18.1-t02-fail-a.pdf): Annotation of subtype is present in Annot tag.
@@ -655,6 +675,8 @@ Page2 dictionary contains Tabs entry with value = "R".
 [7.18.5-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.5%20Links/7.18.5-t01-fail-a.pdf): Link annotation is nested within a Paragraph tag.
 
 [7.18.5-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.5%20Links/7.18.5-t01-pass-a.pdf): Link annotation is nested within a Link tag.
+
+[7.18.5-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.5%20Links/7.18.5-t01-pass-b.pdf): Link annotation is nested within the non-standard structure tag 'Link1' which is role mapped to the standard tag 'Link'.
 
 [7.18.5-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.5%20Links/7.18.5-t02-fail-a.pdf): Contents key is not present in Link annotation.
 
@@ -814,11 +836,11 @@ WMode in CMap stream is 0.
 
 ## 7.21.7 Unicode character maps
 
-[7.21.7-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t01-fail-a.pdf): A font dictionary does not contain the ToUnicode entry and none of the following is true:.
-the font uses MacRomanEncoding, MacExpertEncoding or WinAnsiEncoding,
-the font is a Type 1 or Type 3 font and the glyph names of the glyphs referenced are all contained in the Adobe Glyph List or the set of named characters in the Symbol font, as defined in ISO 32000-1:2008, Annex D,
-the font is a Type 0 font, and its descendant CIDFont uses Adobe-GB1, Adobe-CNS1, Adobe-Japan1 or Adobe-Korea1 character collections
-the font is a non-symbolic TrueType font
+[7.21.7-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t01-fail-a.pdf): A font dictionary does not contain the ToUnicode entry and none of the following is true:
+• the font uses MacRomanEncoding, MacExpertEncoding or WinAnsiEncoding,
+• the font is a Type 1 or Type 3 font and the glyph names of the glyphs referenced are all contained in the Adobe Glyph List or the set of named characters in the Symbol font, as defined in ISO 32000-1:2008, Annex D,
+• the font is a Type 0 font, and its descendant CIDFont uses Adobe-GB1, Adobe-CNS1, Adobe-Japan1 or Adobe-Korea1 character collections
+• the font is a non-symbolic TrueType font
 
 [7.21.7-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t01-pass-a.pdf): A Type0 font uses the Adobe-Japan1 character collection and does not contain the ToUnicode entry.
 

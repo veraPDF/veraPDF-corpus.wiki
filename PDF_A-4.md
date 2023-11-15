@@ -318,6 +318,8 @@
 
 [veraPDF test suite 6-2-4-3-t02-pass-f.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.3%20Uncalibrated%20-Device%20colour%20spaces/veraPDF%20test%20suite%206-2-4-3-t02-pass-f.pdf): DeviceCMYK colour space is used for inside the colored tilling pattern content stream; DefaultCMYK is present in the the pattern resource dictionary and refers to an ICCBased CMYK colour space
 
+[veraPDF test suite 6-2-4-3-t02-pass-g.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.3%20Uncalibrated%20-Device%20colour%20spaces/veraPDF%20test%20suite%206-2-4-3-t02-pass-g.pdf): DeviceN color space with DeviceRGB alternate is used for rendering the XObject; device independent DefaultRGB color space is set
+
 [veraPDF test suite 6-2-4-3-t03-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.3%20Uncalibrated%20-Device%20colour%20spaces/veraPDF%20test%20suite%206-2-4-3-t03-fail-a.pdf): DeviceGray colour space is used for path drawing on the page; Document doesn't contain GTS_PDFA1 OutputIntent
 
 [veraPDF test suite 6-2-4-3-t03-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.3%20Uncalibrated%20-Device%20colour%20spaces/veraPDF%20test%20suite%206-2-4-3-t03-fail-b.pdf): DeviceGray colour space is used in image; Document doesn't contain GTS_PDFA1 OutputIntent
@@ -415,8 +417,6 @@
 [veraPDF test suite 6-2-4-4-t01-fail-i.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.4%20Separation%20and%20DeviceN%20colour%20spaces/veraPDF%20test%20suite%206-2-4-4-t01-fail-i.pdf): Separation color space with ICCBased CMYK alternate is used for rendering; the transparency group on page level contains identical CMYK destination profile
 
 [veraPDF test suite 6-2-4-4-t01-fail-j.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.4%20Separation%20and%20DeviceN%20colour%20spaces/veraPDF%20test%20suite%206-2-4-4-t01-fail-j.pdf): DeviceN color space with ICCBased CMYK alternate is used for rendering; the PDF/A OutputIntent contains identical CMYK profile
-
-[veraPDF test suite 6-2-4-4-t01-fail-k.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.4%20Separation%20and%20DeviceN%20colour%20spaces/veraPDF%20test%20suite%206-2-4-4-t01-fail-k.pdf): DeviceN color space with DeviceRGB alternate is used for rendering the XObject; device independent DefaultRGB color space is set
 
 [veraPDF test suite 6-2-4-4-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.4%20Separation%20and%20DeviceN%20colour%20spaces/veraPDF%20test%20suite%206-2-4-4-t01-pass-a.pdf): DeviceN color space with DeviceCMYK alternate is used in presence of CMYK-based output ICC profile
 
@@ -722,8 +722,7 @@
 
 ### 6.2.10.5 Font metrics
 
-[veraPDF test suite 6-2-10-5-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.5%20Font%20metrics/veraPDF%20test%20suite%206-2-10-5-t01-fail-a.pdf): Width information for glyphs used for rendering is incosistent in Type1 font
-
+[veraPDF test suite 6-2-10-5-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.5%20Font%20metrics/veraPDF%20test%20suite%206-2-10-5-t01-fail-a.pdf)
 [veraPDF test suite 6-2-10-5-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.5%20Font%20metrics/veraPDF%20test%20suite%206-2-10-5-t01-fail-b.pdf): Width information for glyphs used for rendering is incosistent in MMType1 font
 
 [veraPDF test suite 6-2-10-5-t01-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.5%20Font%20metrics/veraPDF%20test%20suite%206-2-10-5-t01-fail-c.pdf): Width information for glyphs used for rendering is incosistent in Type3 font
@@ -764,13 +763,13 @@
 
 ### 6.2.10.7 Unicode character maps
 
-[veraPDF test suite 6-2-10-7-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.7%20Unicode%20character%20maps/veraPDF%20test%20suite%206-2-10-7-t01-fail-a.pdf): ToUnicode CMap is present; the Unicode value is <0000>
+[veraPDF test suite 6-2-10-7-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.7%20Unicode%20character%20maps/veraPDF%20test%20suite%206-2-10-7-t01-fail-a.pdf): ToUnicode CMap is present; the Unicode value is \<0000\>
 
-[veraPDF test suite 6-2-10-7-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.7%20Unicode%20character%20maps/veraPDF%20test%20suite%206-2-10-7-t01-fail-b.pdf): ToUnicode CMap is present; the Unicode value is <fffe>
+[veraPDF test suite 6-2-10-7-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.7%20Unicode%20character%20maps/veraPDF%20test%20suite%206-2-10-7-t01-fail-b.pdf): ToUnicode CMap is present; the Unicode value is \<fffe\>
 
-[veraPDF test suite 6-2-10-7-t01-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.7%20Unicode%20character%20maps/veraPDF%20test%20suite%206-2-10-7-t01-fail-c.pdf): ToUnicode CMap is present; the Unicode value is <feff>
+[veraPDF test suite 6-2-10-7-t01-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.7%20Unicode%20character%20maps/veraPDF%20test%20suite%206-2-10-7-t01-fail-c.pdf): ToUnicode CMap is present; the Unicode value is \<feff\>
 
-[veraPDF test suite 6-2-10-7-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.7%20Unicode%20character%20maps/veraPDF%20test%20suite%206-2-10-7-t01-pass-a.pdf): Unicode values <0000>, <fffe>, <feff> are not present in ToUnicode CMap
+[veraPDF test suite 6-2-10-7-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.7%20Unicode%20character%20maps/veraPDF%20test%20suite%206-2-10-7-t01-pass-a.pdf): Unicode values \<0000\>, \<fffe\>, \<feff\> are not present in ToUnicode CMap
 
 ### 6.2.10.8 Use of ActualText
 
@@ -1062,8 +1061,6 @@
 
 # 6.10 Optional content
 
-[veraPDF test suite 6-10-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.10%20Optional%20content/veraPDF%20test%20suite%206-10-t01-fail-a.pdf): Optional content configuration dictionary contains the Name key with empty value
-
 [veraPDF test suite 6-10-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.10%20Optional%20content/veraPDF%20test%20suite%206-10-t01-fail-b.pdf): Optional content configuration dictionary that forms the value of the D key does not contain the Name key
 
 [veraPDF test suite 6-10-t01-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.10%20Optional%20content/veraPDF%20test%20suite%206-10-t01-fail-c.pdf): Optional content configuration dictionary that is an element in the array that forms the value of the Configs key in the OCProperties dictionary does not contain the Name key
@@ -1071,6 +1068,8 @@
 [veraPDF test suite 6-10-t01-fail-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.10%20Optional%20content/veraPDF%20test%20suite%206-10-t01-fail-d.pdf): Optional content configuration dictionaries contain the Name keys which values are not unique within the conforming PDF/A-4 file
 
 [veraPDF test suite 6-10-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.10%20Optional%20content/veraPDF%20test%20suite%206-10-t01-pass-a.pdf): Optional content configuration dictionary that forms the value of the D key contains the Name key
+
+[veraPDF test suite 6-10-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.10%20Optional%20content/veraPDF%20test%20suite%206-10-t01-pass-b.pdf): Optional content configuration dictionary contains the Name key with empty value
 
 [veraPDF test suite 6-10-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.10%20Optional%20content/veraPDF%20test%20suite%206-10-t02-fail-a.pdf): Optional content configuration dictionary contains the Order key which value references not to all OCGs in the file
 

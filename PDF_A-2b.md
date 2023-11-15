@@ -636,8 +636,7 @@ TWG: A content stream that references other objects, such as images and fonts th
 
 ### 6.2.11.5 Font metrics
 
-[veraPDF test suite 6-2-11-5-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.5%20Font%20metrics/veraPDF%20test%20suite%206-2-11-5-t01-fail-a.pdf): Width information for glyphs used for rendering is incosistent in Type1 font
-
+[veraPDF test suite 6-2-11-5-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.5%20Font%20metrics/veraPDF%20test%20suite%206-2-11-5-t01-fail-a.pdf)
 [veraPDF test suite 6-2-11-5-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.5%20Font%20metrics/veraPDF%20test%20suite%206-2-11-5-t01-fail-b.pdf): Width information for glyphs used for rendering is incosistent in MMType1 font
 
 [veraPDF test suite 6-2-11-5-t01-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.5%20Font%20metrics/veraPDF%20test%20suite%206-2-11-5-t01-fail-c.pdf): Width information for glyphs used for rendering is incosistent in Type3 font
@@ -2029,9 +2028,6 @@ TWG: The pdfaSchema:valueType entry is not essential for validating custom prope
 
 [veraPDF test suite 6-6-2-3-3-t03-fail-g.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.2%20Metadata%20streams/6.6.2.3%20Schemas/6.6.2.3.3%20Extension%20schema%20container%20schemas/veraPDF%20test%20suite%206-6-2-3-3-t03-fail-g.pdf): The pdfaType:prefix entry is missing in the PDF/A ValueType schema
 
-[veraPDF test suite 6-6-2-3-3-t03-fail-h.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.2%20Metadata%20streams/6.6.2.3%20Schemas/6.6.2.3.3%20Extension%20schema%20container%20schemas/veraPDF%20test%20suite%206-6-2-3-3-t03-fail-h.pdf): The pdfaSchema:property entry is missing in PDF/A Extension Schema Container Schema
-TWG: The pdfaSchema:property entry is not essential for validating custom properties
-
 [veraPDF test suite 6-6-2-3-3-t04-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.2%20Metadata%20streams/6.6.2.3%20Schemas/6.6.2.3.3%20Extension%20schema%20container%20schemas/veraPDF%20test%20suite%206-6-2-3-3-t04-fail-a.pdf): The pdfaField:description is missing in the PDF/A Field Value Type schema
 
 [veraPDF test suite 6-6-2-3-3-t04-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.2%20Metadata%20streams/6.6.2.3%20Schemas/6.6.2.3.3%20Extension%20schema%20container%20schemas/veraPDF%20test%20suite%206-6-2-3-3-t04-fail-b.pdf): The pdfaField:name is missing in the PDF/A Field Value Type schema
@@ -2039,6 +2035,9 @@ TWG: The pdfaSchema:property entry is not essential for validating custom proper
 [veraPDF test suite 6-6-2-3-3-t04-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.2%20Metadata%20streams/6.6.2.3%20Schemas/6.6.2.3.3%20Extension%20schema%20container%20schemas/veraPDF%20test%20suite%206-6-2-3-3-t04-fail-c.pdf): The pdfaField:valueType is missing in the PDF/A Field Value Type schema
 
 [veraPDF test suite 6-6-2-3-3-t04-fail-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.2%20Metadata%20streams/6.6.2.3%20Schemas/6.6.2.3.3%20Extension%20schema%20container%20schemas/veraPDF%20test%20suite%206-6-2-3-3-t04-fail-d.pdf): A PDF/A Field Schema namespace prefix is not "pdfaField"
+
+[veraPDF test suite 6-6-2-3-3-t05-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.2%20Metadata%20streams/6.6.2.3%20Schemas/6.6.2.3.3%20Extension%20schema%20container%20schemas/veraPDF%20test%20suite%206-6-2-3-3-t05-pass-a.pdf): The pdfaSchema:property entry is missing in PDF/A Extension Schema Container Schema
+TWG: The pdfaSchema:property entry is not essential for validating custom properties
 
 ## 6.6.4 Version and conformance level identification
 
