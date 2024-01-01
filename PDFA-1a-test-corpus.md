@@ -86,3 +86,5 @@
 
 [veraPDF test suite 6-8-4-t01-pass-e.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1a/6.8%20Logical%20structure/6.8.4%20Natural%20language%20specification/veraPDF%20test%20suite%206-8-4-t01-pass-e.pdf): A Lang entry is present in a structure element dictionary; language code and country code are represented using lowercase letters (case insensitive)
 
+[veraPDF test suite 6-8-4-t01-pass-f.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1a/6.8%20Logical%20structure/6.8.4%20Natural%20language%20specification/veraPDF%20test%20suite%206-8-4-t01-pass-f.pdf): A Lang entry is present in the document's Catalog dictionary; its value is a language identifier as described in PDF Reference 9.8.1. The value is set in Hex format as:  \<feff0065006e002d00470042\>
+

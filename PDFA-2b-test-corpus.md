@@ -1993,6 +1993,12 @@ TWG: A content stream that references other objects, such as images and fonts th
 
 [veraPDF test suite 6-6-2-3-2-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.2%20Metadata%20streams/6.6.2.3%20Schemas/6.6.2.3.2%20Extension%20schemas/veraPDF%20test%20suite%206-6-2-3-2-t01-pass-a.pdf): The Catalog metadata defines custom property, which is used in the same metadata
 
+[veraPDF test suite 6-6-2-3-2-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.2%20Metadata%20streams/6.6.2.3%20Schemas/6.6.2.3.2%20Extension%20schemas/veraPDF%20test%20suite%206-6-2-3-2-t01-pass-b.pdf): The Catalog metadata defines custom property, which is used in the page metadata
+
+[veraPDF test suite 6-6-2-3-2-t01-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.2%20Metadata%20streams/6.6.2.3%20Schemas/6.6.2.3.2%20Extension%20schemas/veraPDF%20test%20suite%206-6-2-3-2-t01-pass-c.pdf): The Catalog metadata defines custom property; The page metadata replaces the definition of this property
+
+[veraPDF test suite 6-6-2-3-2-t01-pass-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.2%20Metadata%20streams/6.6.2.3%20Schemas/6.6.2.3.2%20Extension%20schemas/veraPDF%20test%20suite%206-6-2-3-2-t01-pass-d.pdf): The Catalog metadata defines custom value used in a custom property in the page metadata
+
 #### 6.6.2.3.3 Extension schema container schemas
 
 [veraPDF test suite 6-6-2-3-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.2%20Metadata%20streams/6.6.2.3%20Schemas/6.6.2.3.3%20Extension%20schema%20container%20schemas/veraPDF%20test%20suite%206-6-2-3-3-t01-fail-a.pdf): The pdfaSchema:namespaceURI entry is missing in PDF/A Extension Schema Container Schema

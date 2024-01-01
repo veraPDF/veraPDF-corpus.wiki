@@ -37,6 +37,8 @@ ISO 19005-1:2005/Cor.2:2011: In a linearized PDF, if the ID keyword is present i
 
 [veraPDF test suite 6-1-4-t02-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.4%20Cross%20reference%20table/veraPDF%20test%20suite%206-1-4-t02-fail-b.pdf): Cross reference subsection is incorrectly formatted: the xref keyword and the following cross reference subsection header are separated by two LF characters
 
+[veraPDF test suite 6-1-4-t03-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.4%20Cross%20reference%20table/veraPDF%20test%20suite%206-1-4-t03-fail-a.pdf): Cross reference table contains the xref stream
+
 [veraPDF test suite 6-1-4-t03-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.4%20Cross%20reference%20table/veraPDF%20test%20suite%206-1-4-t03-pass-a.pdf): File is a valid PDF/A-1b document: Object, whose offset is not referenced in the cross reference table, contains Length entry with wrong value. 
 
 [veraPDF test suite 6-1-4-t03-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.4%20Cross%20reference%20table/veraPDF%20test%20suite%206-1-4-t03-pass-b.pdf): File is a valid PDF/A-1b document: Object, whose offset is not referenced in the cross reference table, contains invalid hexadecimal string. 
