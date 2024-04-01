@@ -30,20 +30,6 @@
 
 [8.2.5.25-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.2%20Logical%20structure/8.2.5%20Additional%20requirements%20for%20specific%20structure%20types/8.2.5.25%20List%20(L,%20LI,%20LBody)/8.2.5.25-t01-fail-a.pdf): The ListNumbering attribute has value None on the List structure element.
 
-# 8.4 Text representation for content
-
-## 8.4.3 Replacements and alternatives for text
-
-[8.4.3-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.4%20Text%20representation%20for%20content/8.4.3%20Replacements%20and%20alternatives%20for%20text/8.4.3-t02-fail-a.pdf): The ActualText entry in a property list of marked-content sequence contains PUA values.
-
-[8.4.3-t03-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.4%20Text%20representation%20for%20content/8.4.3%20Replacements%20and%20alternatives%20for%20text/8.4.3-t03-fail-a.pdf): The Alt entry in a property list of marked-content sequence contains PUA values.
-
-# 8.5 Real content without textual semantics
-
-## 8.5.1 General
-
-[8.5.1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.5%20Real%20content%20without%20textual%20semantics/8.5.1%20General/8.5.1-t01-fail-a.pdf): Line art content does not have an alternate textual representation and is not enclosed within Figure or Formula structure elements.
-
 # 8.6 Text string objects
 
 [8.6-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.6%20Text%20string%20objects/8.6-t01-fail-a.pdf): The Lang entry contains the Unicode PUA value.
@@ -61,10 +47,6 @@
 # 8.9 Annotations
 
 ## 8.9.2 Semantics and content
-
-### 8.9.2.1 General
-
-[8.9.2.1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.9%20Annotations/8.9.2%20Semantics%20and%20content/8.9.2.1%20General/8.9.2.1-t01-fail-a.pdf): The annotation is not included in the structure tree.
 
 ### 8.9.2.2 Annotations as artifacts
 
@@ -87,10 +69,6 @@
 ### 8.10.2.3 Contents entry
 
 [8.10.2.3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.10%20Forms/8.10.2%20Context/8.10.2.3%20Contents%20entry/8.10.2.3-t01-fail-a.pdf): Contents entry is not provided to supply description and context for the widget.
-
-## 8.10.3 Fields
-
-[8.10.3.5-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.10%20Forms/8.10.3%20Fields/8.10.3.5-t01-fail-a.pdf): The alternative text is not provided for the appearance of a signature graphic.
 
 # 8.14 Use of embedded files
 

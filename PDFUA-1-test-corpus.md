@@ -553,25 +553,25 @@ Password is "password".
 [7.18.1-t01-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.1%20General/7.18.1-t01-pass-c.pdf): Annotation of the subtype "FREETEXT" (in upper case) is not standard.
 FREETEXT annot is present in Annot tag.
 
-[7.18.1-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.1%20General/7.18.1-t02-fail-a.pdf): Annotation of subtype is present in Annot tag.
+[7.18.1-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.1%20General/7.18.1-t02-fail-a.pdf): Annotation of subtype Highlight is present in Annot tag.
 Contents key is not present in OBJR.
 Alt entry is not present in Annot structure element.
 
-[7.18.1-t02-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.1%20General/7.18.1-t02-fail-b.pdf): Annotation of subtype is present in Annot tag.
+[7.18.1-t02-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.1%20General/7.18.1-t02-fail-b.pdf): Annotation of subtype Highlight is present in Annot tag.
 Contents key is not present in OBJR.
 Alt entry is present in Annot structure element.
 Value of Alt is empty.
 
-[7.18.1-t02-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.1%20General/7.18.1-t02-fail-c.pdf): Annotation of subtype is present in Annot tag.
+[7.18.1-t02-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.1%20General/7.18.1-t02-fail-c.pdf): Annotation of subtype Highlight is present in Annot tag.
 Alt entry is not present in Annot structure element.
 Contents key is present in OBJR.
 Value of Contents is empty.
 
-[7.18.1-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.1%20General/7.18.1-t02-pass-a.pdf): Annotation of subtype is present in Annot tag.
+[7.18.1-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.1%20General/7.18.1-t02-pass-a.pdf): Annotation of subtype Highlight is present in Annot tag.
 Contents key is not present in OBJR.
 Alt entry is present in Annot structure element.
 
-[7.18.1-t02-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.1%20General/7.18.1-t02-pass-b.pdf): Annotation of subtype is present in Annot tag.
+[7.18.1-t02-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.1%20General/7.18.1-t02-pass-b.pdf): Annotation of subtype Highlight is present in Annot tag.
 Alt entry is not present in Annot structure element.
 Contents key is present in OBJR.
 
