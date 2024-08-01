@@ -56,6 +56,14 @@ LI rolemapped to LI.
 
 [8.2.4-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.2%20Logical%20structure/8.2.4%20Structure%20types/8.2.4-t02-pass-a.pdf): All structure elements in document have Standard type.
 
+[8.2.4-t03-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.2%20Logical%20structure/8.2.4%20Structure%20types/8.2.4-t03-fail-a.pdf): Structure type Q is role mapped to type P within explicitly provided namespace http://www.w3.org/1999/xhtml.
+
+[8.2.4-t03-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.2%20Logical%20structure/8.2.4%20Structure%20types/8.2.4-t03-pass-a.pdf): Structure type Q is role mapped to type P within not explicitly provided namespace http://iso.org/pdf/ssn.
+
+[8.2.4-t04-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.2%20Logical%20structure/8.2.4%20Structure%20types/8.2.4-t04-fail-a.pdf): Structure type H1 is role mapped to type Standard structure type.
+
+[8.2.4-t04-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.2%20Logical%20structure/8.2.4%20Structure%20types/8.2.4-t04-pass-a.pdf): Standard structure type H1 is role mapped to non-standard structure type Standard.
+
 ## 8.2.5 Additional requirements for specific structure types
 
 ### 8.2.5.2 Document and DocumentFragment
@@ -63,6 +71,12 @@ LI rolemapped to LI.
 [8.2.5.2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.2%20Logical%20structure/8.2.5%20Additional%20requirements%20for%20specific%20structure%20types/8.2.5.2%20Document%20and%20DocumentFragment/8.2.5.2-t01-fail-a.pdf): The StructureTreeRoot contains no element instead of a Document structure element.
 
 [8.2.5.2-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.2%20Logical%20structure/8.2.5%20Additional%20requirements%20for%20specific%20structure%20types/8.2.5.2%20Document%20and%20DocumentFragment/8.2.5.2-t02-fail-a.pdf): The document structure element doesn't belong to the PDF 2.0 namespace.
+
+### 8.2.5.12 Heading (Hn) and (H)
+
+[8.2.5.12-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.2%20Logical%20structure/8.2.5%20Additional%20requirements%20for%20specific%20structure%20types/8.2.5.12%20Heading%20(Hn)%20and%20(H)/8.2.5.12-t01-fail-a.pdf): H structure type exists.
+
+[8.2.5.12-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.2%20Logical%20structure/8.2.5%20Additional%20requirements%20for%20specific%20structure%20types/8.2.5.12%20Heading%20(Hn)%20and%20(H)/8.2.5.12-t01-pass-a.pdf): H1 structure type exists instead of H.
 
 ### 8.2.5.25 List (L, LI, LBody)
 
@@ -125,6 +139,12 @@ TD "a cell" references to an undefined Header "12345".
 
 [8.2.5.28.2-t01-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.2%20Logical%20structure/8.2.5%20Additional%20requirements%20for%20specific%20structure%20types/8.2.5.28%20Figure/8.2.5.28.2%20Figure%20properties/8.2.5.28.2-t01-pass-c.pdf): ActualText is present in Figure.
 Value of ActualText is empty.
+
+### 8.2.5.29 Formula
+
+[8.2.5.29-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.2%20Logical%20structure/8.2.5%20Additional%20requirements%20for%20specific%20structure%20types/8.2.5.29%20Formula/8.2.5.29-t01-fail-a.pdf): Math structure element is not a child element of Formula structure element.
+
+[8.2.5.29-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.2%20Logical%20structure/8.2.5%20Additional%20requirements%20for%20specific%20structure%20types/8.2.5.29%20Formula/8.2.5.29-t01-pass-a.pdf): Math structure element is a child element of Formula structure element.
 
 # 8.4 Text representation for content
 
