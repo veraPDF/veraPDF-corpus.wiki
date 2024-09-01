@@ -423,7 +423,7 @@ ISO 19005-1:2005/Cor.2:2011 - If an annotation dictionary's Subtype key has a va
 
 [veraPDF test suite 6-7-2-t04-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.2%20Properties/veraPDF%20test%20suite%206-7-2-t04-fail-c.pdf): The XMP Dynamic Media Schema is not defined in XMP 2004
 
-[veraPDF test suite 6-7-2-t05-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.2%20Properties/veraPDF%20test%20suite%206-7-2-t05-fail-a.pdf): Page metadata is compressed
+[veraPDF test suite 6-7-2-t05-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.2%20Properties/veraPDF%20test%20suite%206-7-2-t05-pass-a.pdf): Page metadata is compressed
 
 [veraPDF test suite 6-7-2-t06-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.2%20Properties/veraPDF%20test%20suite%206-7-2-t06-fail-a.pdf): The property "contributor", which is permitted in Dublin Core Schema in XMP 2004, is not used in accordance with definition
 

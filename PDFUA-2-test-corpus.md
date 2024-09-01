@@ -54,9 +54,14 @@ LI rolemapped to LI.
 
 [8.2.4-t02-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.2%20Logical%20structure/8.2.4%20Structure%20types/8.2.4-t02-fail-b.pdf): Non-standard structure elements "Text body" and "Standard" are rolemapped to each other.
 
+[8.2.4-t02-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.2%20Logical%20structure/8.2.4%20Structure%20types/8.2.4-t02-fail-c.pdf): Structure type http://iso.org/pdf2/ssn:Q is role mapped to itself in the RoleMapNs dictionary.
+
 [8.2.4-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.2%20Logical%20structure/8.2.4%20Structure%20types/8.2.4-t02-pass-a.pdf): All structure elements in document have Standard type.
 
 [8.2.4-t03-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.2%20Logical%20structure/8.2.4%20Structure%20types/8.2.4-t03-fail-a.pdf): Structure type Q is role mapped to type P within explicitly provided namespace http://www.w3.org/1999/xhtml.
+
+[8.2.4-t03-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.2%20Logical%20structure/8.2.4%20Structure%20types/8.2.4-t03-fail-b.pdf): Structure type http://iso.org/pdf2/ssn:Q is role mapped to http://www.w3.org/1999/xhtml:T.
+Structure type http://www.w3.org/1999/xhtml:T is role mapped to http://iso.org/pdf2/ssn:P.
 
 [8.2.4-t03-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.2%20Logical%20structure/8.2.4%20Structure%20types/8.2.4-t03-pass-a.pdf): Structure type Q is role mapped to type P within not explicitly provided namespace http://iso.org/pdf/ssn.
 
