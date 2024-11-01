@@ -422,6 +422,22 @@ TWG: A content stream that references other objects, such as images and fonts th
 
 [veraPDF test suite 6-2-8-1-t03-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.8%20Images/6.2.8.1%20General/veraPDF%20test%20suite%206-2-8-1-t03-pass-a.pdf): An Image dictionary contains the Intent key with allowed values
 
+### 6.2.8.3 JPEG2000
+
+[veraPDF test suite 6-2-8-3-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.8%20Images/6.2.8.3%20JPEG2000/veraPDF%20test%20suite%206-2-8-3-t01-fail-b.pdf): NC entry (number of components) in the 'ihdr' box of JPEG image has value 5 that is neither 1, 3 or 4
+
+[veraPDF test suite 6-2-8-3-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.8%20Images/6.2.8.3%20JPEG2000/veraPDF%20test%20suite%206-2-8-3-t01-pass-a.pdf): JPEG2000 image contains correct header and ColorSpace entry
+
+[veraPDF test suite 6-2-8-3-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.8%20Images/6.2.8.3%20JPEG2000/veraPDF%20test%20suite%206-2-8-3-t01-pass-b.pdf): JPEG2000 image contains correct header and doesn't have ColorSpace entry
+
+[veraPDF test suite 6-2-8-3-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.8%20Images/6.2.8.3%20JPEG2000/veraPDF%20test%20suite%206-2-8-3-t02-fail-a.pdf): JPEG2000 image doesn't have ColorSpace entry. Header of image contains 2 'colr' boxes each with colour specification
+
+[veraPDF test suite 6-2-8-3-t03-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.8%20Images/6.2.8.3%20JPEG2000/veraPDF%20test%20suite%206-2-8-3-t03-fail-a.pdf): JPEG2000 image doesn't have ColorSpace entry. The value 0x04 of the METH entry in its 'colr' box is different from 0x01, 0x02 or 0x03
+
+[veraPDF test suite 6-2-8-3-t04-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.8%20Images/6.2.8.3%20JPEG2000/veraPDF%20test%20suite%206-2-8-3-t04-fail-a.pdf): JPEG2000 image doesn't have ColorSpace entry. JPEG2000 image uses enumerated colour space 19 (CIEJab)
+
+[veraPDF test suite 6-2-8-3-t05-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.8%20Images/6.2.8.3%20JPEG2000/veraPDF%20test%20suite%206-2-8-3-t05-fail-a.pdf): The bit-depth of the JPEG2000 data has value 41. 'bpcc' box is not present
+
 ## 6.2.9 XObjects
 
 ### 6.2.9.1 Form XObjects

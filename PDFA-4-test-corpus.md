@@ -378,6 +378,8 @@
 
 [veraPDF test suite 6-2-4-3-t04-fail-u.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.3%20Uncalibrated%20-Device%20colour%20spaces/veraPDF%20test%20suite%206-2-4-3-t04-fail-u.pdf): DeviceGray colour space is used for rendering; the transparency group on page level defines ICCBased Gray colour space, but no Output Intent is defined
 
+[veraPDF test suite 6-2-4-3-t04-fail-v.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.3%20Uncalibrated%20-Device%20colour%20spaces/veraPDF%20test%20suite%206-2-4-3-t04-fail-v.pdf): DeviceRGB color space is used for rendering; the non-usolated transparency group XObject contains CalRGB color space; the page transparency group contains DeviceCMYK color space. PDF/A-1 OutputIntent uses CMYK-based output ICC profile
+
 [veraPDF test suite 6-2-4-3-t04-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.3%20Uncalibrated%20-Device%20colour%20spaces/veraPDF%20test%20suite%206-2-4-3-t04-pass-a.pdf): DeviceRGB colour space is used for rendering; the transparency group on page level defines ICCBased RGB colour space
 
 [veraPDF test suite 6-2-4-3-t04-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.3%20Uncalibrated%20-Device%20colour%20spaces/veraPDF%20test%20suite%206-2-4-3-t04-pass-b.pdf): DeviceRGB colour space is used for text stroke, DeviceGray - for fill; text rendering mode is 2; the transparency Group contains ICCBased RGB colour space; PDF/A-1 OutputIntent has a monochrome output ICC profile
@@ -386,7 +388,7 @@
 
 [veraPDF test suite 6-2-4-3-t04-pass-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.3%20Uncalibrated%20-Device%20colour%20spaces/veraPDF%20test%20suite%206-2-4-3-t04-pass-d.pdf): DeviceRGB color space is used for rendering; the transparency group XObject contains DeviceRGB color space; the page transparency group contains ICCBased RGB color space; no OutputIntent is defined
 
-[veraPDF test suite 6-2-4-3-t04-pass-e.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.3%20Uncalibrated%20-Device%20colour%20spaces/veraPDF%20test%20suite%206-2-4-3-t04-pass-e.pdf): DeviceRGB color space is used for rendering; the transparency group XObject contains CalRGB color space; the page transparency group contains DeviceCMYK color space. PDF/A-1 OutputIntent uses CMYK-based output ICC profile
+[veraPDF test suite 6-2-4-3-t04-pass-e.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.3%20Uncalibrated%20-Device%20colour%20spaces/veraPDF%20test%20suite%206-2-4-3-t04-pass-e.pdf): DeviceRGB color space is used for rendering; the isolated transparency group XObject contains CalRGB color space; the page transparency group contains DeviceCMYK color space. PDF/A-1 OutputIntent uses CMYK-based output ICC profile
 
 [veraPDF test suite 6-2-4-3-t04-pass-f.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.3%20Uncalibrated%20-Device%20colour%20spaces/veraPDF%20test%20suite%206-2-4-3-t04-pass-f.pdf): DeviceRGB is used for rendering the XObject X1 which Group defines DeviceRGB color space; X1 is a resource of the XObject X0; the page transparency group contains ICCBased RGB color space
 
@@ -394,7 +396,7 @@
 
 [veraPDF test suite 6-2-4-3-t04-pass-h.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.3%20Uncalibrated%20-Device%20colour%20spaces/veraPDF%20test%20suite%206-2-4-3-t04-pass-h.pdf): Type 3 font is used for rendering on the page; the glyphs use DeviceCMYK colour space for rendering; the transparency group defines ICCBased CMYK colour space. The PDF/A-1 OutputIntent has a monochrome output ICC profile
 
-[veraPDF test suite 6-2-4-3-t04-pass-i.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.3%20Uncalibrated%20-Device%20colour%20spaces/veraPDF%20test%20suite%206-2-4-3-t04-pass-i.pdf): DeviceCMYK color space is used for rendering; the transparency group XObject contains ICCBasedCMYK color space; the page transparency group contains DeviceRGB color space; the PDF/A-1 OutputIntent uses an RGB-based output ICC profile
+[veraPDF test suite 6-2-4-3-t04-pass-i.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.3%20Uncalibrated%20-Device%20colour%20spaces/veraPDF%20test%20suite%206-2-4-3-t04-pass-i.pdf): DeviceCMYK color space is used for rendering; the isolated transparency group XObject contains ICCBasedCMYK color space; the page transparency group contains DeviceRGB color space; the PDF/A-1 OutputIntent uses an RGB-based output ICC profile
 
 ### 6.2.4.4 Separation and DeviceN colour spaces
 
