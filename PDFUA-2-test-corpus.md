@@ -87,7 +87,11 @@ Structure type http://www.w3.org/1999/xhtml:T is role mapped to http://iso.org/p
 
 [8.2.5.20-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.2%20Logical%20structure/8.2.5%20Additional%20requirements%20for%20specific%20structure%20types/8.2.5.20%20Link%20and%20Reference/8.2.5.20-t02-fail-a.pdf): The structure element contains Link annotations that target different locations.
 
+[8.2.5.20-t02-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.2%20Logical%20structure/8.2.5%20Additional%20requirements%20for%20specific%20structure%20types/8.2.5.20%20Link%20and%20Reference/8.2.5.20-t02-fail-b.pdf): The structure element contains Link annotations that target different locations.
+
 [8.2.5.20-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.2%20Logical%20structure/8.2.5%20Additional%20requirements%20for%20specific%20structure%20types/8.2.5.20%20Link%20and%20Reference/8.2.5.20-t02-pass-a.pdf): The structure element does not contain Link annotations that target different locations.
+
+[8.2.5.20-t02-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/8.2%20Logical%20structure/8.2.5%20Additional%20requirements%20for%20specific%20structure%20types/8.2.5.20%20Link%20and%20Reference/8.2.5.20-t02-pass-b.pdf): The structure element does not contain Link annotations that target different locations.
 
 ### 8.2.5.25 List (L, LI, LBody)
 
