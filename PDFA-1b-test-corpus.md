@@ -347,6 +347,7 @@ ISO 19005-1:2005/Cor 2:2011:  A Group object with an S key with a value of Trans
 
 [veraPDF test suite 6-4-t03-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.4%20Transparency/veraPDF%20test%20suite%206-4-t03-pass-b.pdf): The CA and ca keys are present in an ExtGState objects with 1.0000001 and 0.9999999 values
 
+[veraPDF test suite 6-4-t04-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.4%20Transparency/veraPDF%20test%20suite%206-4-t04-fail-a.pdf)
 # 6.5 Annotations
 
 ## 6.5.3 Annotation dictionaries

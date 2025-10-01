@@ -614,6 +614,7 @@ TWG: A content stream that references other objects, such as images and fonts th
 
 [veraPDF test suite 6-2-11-3-3-t03-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.3%20Composite%20fonts/6.2.11.3.3%20CMaps/veraPDF%20test%20suite%206-2-11-3-3-t03-fail-a.pdf): The CMap references other CMap which is not listed in ISO 32000-1:2008, 9.7.5.2 Table 118
 
+[veraPDF test suite 6-2-11-3-3-t03-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.3%20Composite%20fonts/6.2.11.3.3%20CMaps/veraPDF%20test%20suite%206-2-11-3-3-t03-fail-b.pdf)
 [veraPDF test suite 6-2-11-3-3-t03-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.3%20Composite%20fonts/6.2.11.3.3%20CMaps/veraPDF%20test%20suite%206-2-11-3-3-t03-pass-a.pdf): The CMap references other CMap which is listed in ISO 32000-1:2008, 9.7.5.2 Table 118
 
 ### 6.2.11.4 Embedding
