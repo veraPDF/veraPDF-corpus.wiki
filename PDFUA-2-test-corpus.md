@@ -12,6 +12,8 @@
 
 [5-t05-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/5%20Version%20identification/5-t05-fail-a.pdf): Property 'pdfuaid:rev' of the PDF/UA Identification Schema does not have the four digit year number.
 
+[5-t05-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-2/5%20Version%20identification/5-t05-fail-b.pdf): The value of "pdfuaid:rev" is not "2024".
+
 # 8.2 Logical structure
 
 ## 8.2.1 General

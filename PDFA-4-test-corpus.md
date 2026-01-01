@@ -1037,6 +1037,8 @@
 
 [veraPDF test suite 6-7-3-t01-fail-i.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.7%20Metadata/6.7.3%20Version%20identification/veraPDF%20test%20suite%206-7-3-t01-fail-i.pdf): "conformance" property is present in the PDF/A identification schema
 
+[veraPDF test suite 6-7-3-t05-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.7%20Metadata/6.7.3%20Version%20identification/veraPDF%20test%20suite%206-7-3-t05-fail-a.pdf): The value of "pdfaid:rev" is not "2020"
+
 ## 6.7.5 File provenance information
 
 [veraPDF test suite 6-7-5-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.7%20Metadata/6.7.5%20File%20provenance%20information/veraPDF%20test%20suite%206-7-5-t01-pass-a.pdf): The xmpMM:History property is used inside the XMP metadata stream; action and when fields are specified
