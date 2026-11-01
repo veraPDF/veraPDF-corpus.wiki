@@ -314,21 +314,21 @@ ISO 19005-1:2005/Cor 2:2011: Any named resource present in a resources dictionar
 
 ## 6.3.5 Font subsets
 
-[6-3-5-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.3%20Fonts/6.3.5%20Font%20subsets/6-3-5-t02-fail-a.pdf): The FontDescriptor of Type 1 font does not contain a CharSet
+[veraPDF test suite 6-3-5-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.3%20Fonts/6.3.5%20Font%20subsets/veraPDF%20test%20suite%206-3-5-t02-fail-a.pdf): The FontDescriptor of Type 1 font does not contain a CharSet
 
-[6-3-5-t02-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.3%20Fonts/6.3.5%20Font%20subsets/6-3-5-t02-fail-b.pdf): The FontDescriptor of Type 1 font contains a CharSet which value is an empty string
+[veraPDF test suite 6-3-5-t02-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.3%20Fonts/6.3.5%20Font%20subsets/veraPDF%20test%20suite%206-3-5-t02-fail-b.pdf): The FontDescriptor of Type 1 font contains a CharSet which value is an empty string
 
-[6-3-5-t02-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.3%20Fonts/6.3.5%20Font%20subsets/6-3-5-t02-fail-c.pdf): The FontDescriptor of Type 1 font contains a CharSet string listing not all character names defined in the font subset
+[veraPDF test suite 6-3-5-t02-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.3%20Fonts/6.3.5%20Font%20subsets/veraPDF%20test%20suite%206-3-5-t02-fail-c.pdf): The FontDescriptor of Type 1 font contains a CharSet string listing not all character names defined in the font subset
 
-[6-3-5-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.3%20Fonts/6.3.5%20Font%20subsets/6-3-5-t02-pass-a.pdf): The FontDescriptor of Type 1 font contains CharSet string listing the character names defined in the font subset and some extra names
+[veraPDF test suite 6-3-5-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.3%20Fonts/6.3.5%20Font%20subsets/veraPDF%20test%20suite%206-3-5-t02-pass-a.pdf): The FontDescriptor of Type 1 font contains CharSet string listing the character names defined in the font subset and some extra names
 
-[6-3-5-t02-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.3%20Fonts/6.3.5%20Font%20subsets/6-3-5-t02-pass-b.pdf): The FontDescriptor of Type 1 font contains a CharSet string listing those character names which are used for rendering and defined in the font subset
+[veraPDF test suite 6-3-5-t02-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.3%20Fonts/6.3.5%20Font%20subsets/veraPDF%20test%20suite%206-3-5-t02-pass-b.pdf): The FontDescriptor of Type 1 font contains a CharSet string listing those character names which are used for rendering and defined in the font subset
 
-[6-3-5-t03-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.3%20Fonts/6.3.5%20Font%20subsets/6-3-5-t03-fail-a.pdf): The FontDescriptor of CIDFont does not contain a CIDSet stream
+[veraPDF test suite 6-3-5-t03-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.3%20Fonts/6.3.5%20Font%20subsets/veraPDF%20test%20suite%206-3-5-t03-fail-a.pdf): The FontDescriptor of CIDFont does not contain a CIDSet stream
 
-[6-3-5-t03-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.3%20Fonts/6.3.5%20Font%20subsets/6-3-5-t03-fail-b.pdf): The FontDescriptor of CIDFont contains a CIDSet stream which does not list all character names of glyphs present in the embedded font file
+[veraPDF test suite 6-3-5-t03-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.3%20Fonts/6.3.5%20Font%20subsets/veraPDF%20test%20suite%206-3-5-t03-fail-b.pdf): The FontDescriptor of CIDFont contains a CIDSet stream which does not list all character names of glyphs present in the embedded font file
 
-[6-3-5-t03-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.3%20Fonts/6.3.5%20Font%20subsets/6-3-5-t03-fail-c.pdf): The FontDescriptor of CIDFont contains an empty CIDSet stream
+[veraPDF test suite 6-3-5-t03-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.3%20Fonts/6.3.5%20Font%20subsets/veraPDF%20test%20suite%206-3-5-t03-fail-c.pdf): The FontDescriptor of CIDFont contains an empty CIDSet stream
 
 ## 6.3.6 Font metrics
 

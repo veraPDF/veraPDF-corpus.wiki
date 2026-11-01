@@ -459,6 +459,9 @@ Scope attribute is not defined for the TH cells "15-003" and "Failure Condition"
 
 [7.5-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.5%20Tables/7.5-t01-fail-b.pdf): Scope, Associated Headers and ID are not present in standard structure types of Table.
 
+[7.5-t01-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.5%20Tables/7.5-t01-fail-c.pdf): Table has row and column headers but not all TH cells have a Scope attribute.
+TD cells do not have an ID.
+
 [7.5-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.5%20Tables/7.5-t01-pass-a.pdf): ID and Header are not present in standard structure types of Table.
 Scope attribute is present for all TH cells.
 

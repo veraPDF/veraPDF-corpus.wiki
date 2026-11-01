@@ -162,9 +162,13 @@
 
 [veraPDF test suite 6-2-2-t02-pass-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.2%20Content%20streams/veraPDF%20test%20suite%206-2-2-t02-pass-d.pdf): File is a valid PDF/A-4 document: The Form XObject resources dictionary defines all named resources referenced by the form content stream
 
+[veraPDF test suite 6-2-2-t02-pass-e.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.2%20Content%20streams/veraPDF%20test%20suite%206-2-2-t02-pass-e.pdf): Type3 font glyphs use named resource in their streams. This named resource is defined in the /Resources dictionary of the CharProc streams
+
 [veraPDF test suite 6-2-2-t03-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.2%20Content%20streams/veraPDF%20test%20suite%206-2-2-t03-fail-a.pdf): XObject content stream references named resource; the resource is absent in the document
 
 [veraPDF test suite 6-2-2-t03-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.2%20Content%20streams/veraPDF%20test%20suite%206-2-2-t03-fail-b.pdf): The content stream references XObject; the resource is absent in the document
+
+[veraPDF test suite 6-2-2-t03-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.2%20Content%20streams/veraPDF%20test%20suite%206-2-2-t03-pass-a.pdf): a Page content stream does not use any named resources. Page dictionary does not contain the Resources dictionary
 
 [veraPDF test suite 6-2-2-t04-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.2%20Content%20streams/veraPDF%20test%20suite%206-2-2-t04-fail-a.pdf):  The named resource is not referenced for rendering and has incorrect Length entry in its stream dictionary
 
@@ -493,14 +497,6 @@
 [veraPDF test suite 6-2-5-t03-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.5%20Extended%20graphics%20state/veraPDF%20test%20suite%206-2-5-t03-pass-b.pdf): The HalftoneType key has value 5; components represent colorants Red, Green, Blue; the TransferFunction key is present in halftone dictionaries
 
 [veraPDF test suite 6-2-5-t04-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.5%20Extended%20graphics%20state/veraPDF%20test%20suite%206-2-5-t04-fail-a.pdf): The halftone dictionary contains the HalftoneName key
-
-[veraPDF test suite 6-2-5-t05-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.5%20Extended%20graphics%20state/veraPDF%20test%20suite%206-2-5-t05-fail-a.pdf):  There are components in a Type 5 halftone dictionary representing colorants Red, Green, Blue; the TransferFunction key is not present in the halftone dictionaries (except Default)
-
-[veraPDF test suite 6-2-5-t05-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.5%20Extended%20graphics%20state/veraPDF%20test%20suite%206-2-5-t05-fail-b.pdf):  There are components in a Type 5 halftone dictionary representing colorants Cyan, Magenta, Yellow, Black; the TransferFunction key is present in a halftone dictionary
-
-[veraPDF test suite 6-2-5-t05-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.5%20Extended%20graphics%20state/veraPDF%20test%20suite%206-2-5-t05-fail-c.pdf): The TransferFunction key is used in the Type1 halftone dictionary not associated with any colorant
-
-[veraPDF test suite 6-2-5-t05-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.5%20Extended%20graphics%20state/veraPDF%20test%20suite%206-2-5-t05-pass-a.pdf):  There are components in a Type 5 halftone dictionary representing colorants Cyan, Magenta, Yellow, Black; the TransferFunction key is not present in a halftone dictionary
 
 ## 6.2.7 Images
 
